@@ -1,0 +1,54 @@
+{
+ "sha256": "9c0c74d0f8a489c5299c80a2bb9311eccb446d36777e1d44f5c20ed5a9070a4b",
+ "q": "585e2376976a0363",
+ "model": "gemini-2.5-flash",
+ "who": "제미나이(소리·화면) — 회원 허락 2026-11-08",
+ "usage": {
+  "promptTokenCount": 7288,
+  "candidatesTokenCount": 376,
+  "totalTokenCount": 9303,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 798
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5786
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 704
+   }
+  ],
+  "thoughtsTokenCount": 1639,
+  "serviceTier": "standard"
+ },
+ "result": {
+  "voice": {
+   "natural": "전반적으로 자연스럽고 명확하게 들립니다.",
+   "issues": []
+  },
+  "script_match": [],
+  "sfx": {
+   "overall": "효과음이 적절한 위치에 배치되어 영상의 흐름을 잘 보조하며, 크기나 개수가 과하지 않습니다.",
+   "issues": []
+  },
+  "mix": "나레이션 볼륨이 일정하고 배경 잡음 없이 깨끗하게 들립니다. 전체적인 오디오 믹싱이 좋습니다.",
+  "picture": [
+   {
+    "t": 8.68,
+    "what": "영상에서 주로 보여주는 'FREEZEN SLUSH' 컵과 다른 디자인의 컵(아이스크림 콘 모양)이 등장하여 제품 혼동을 줄 수 있습니다."
+   },
+   {
+    "t": 14.79,
+    "what": "나레이션에서는 '주스든 탄산이든'이라고 언급하지만, 화면에는 커피나 우유가 들어간 듯한 음료가 슬러시로 변하는 장면이 나와 제품의 적용 범위에 대해 오해를 줄 수 있습니다."
+   }
+  ],
+  "verdict": "고칠 곳 있음",
+  "fix_first": [
+   "제품의 특징과 일치하지 않는 다른 디자인의 컵이 나오는 장면을 수정하거나 제거해야 합니다.",
+   "나레이션 내용('주스든 탄산이든')과 일치하지 않는 커피/우유 음료가 슬러시로 변하는 장면을 수정하거나 제거하여 시청자의 혼동을 막아야 합니다."
+  ]
+ }
+}

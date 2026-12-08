@@ -1,0 +1,290 @@
+{
+ "src_urls": {
+  "Ry4WcQMnhWY": "https://www.youtube.com/shorts/Ry4WcQMnhWY",
+  "UNZQG6Wtr7k": "https://www.youtube.com/shorts/UNZQG6Wtr7k",
+  "pBSuNfswQpY": "https://www.youtube.com/shorts/pBSuNfswQpY",
+  "1Drx8jPXaaU": "https://www.youtube.com/shorts/1Drx8jPXaaU"
+ },
+ "_note": "세로 1080×1920 원본만 · 영상 창 1080×1334 · Ry4/UNZQ 위 박힌 자막(y150~260)·[광고]는 cy 0.5(y293~)로 창 밖 · pBSu 아래 자막(y1420~)은 cy 0.1(y58~1392)로 창 밖 + 왼쪽 위 '광고' delogo · 1Drx 아래 자막(y1270~)은 zoom 1.1 cy 0(y0~1213)으로 창 밖 + 오른쪽 위 [광고] delogo · UNZQ 10.5~ 는 Ry4 와 같은 장면이라 안 씀",
+ "lines": {
+  "T": [
+   {
+    "src": "_thumb.mp4",
+    "a": 0,
+    "b": 2,
+    "see": "썸네일 정지 컷 — UNZQ 6.2초(벽 디스펜서 + 칫솔 위 치약)",
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0,
+    "dur": 0.7
+   },
+   {
+    "src": "Ry4WcQMnhWY.mp4",
+    "a": 3.5,
+    "b": 4.95,
+    "see": "치약을 디스펜서에 꽂음",
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   }
+  ],
+  "L1": [
+   {
+    "src": "1Drx8jPXaaU_clean.mp4",
+    "a": 1.5,
+    "b": 2.55,
+    "see": "손으로 치약 쥐고 짬",
+    "cx": 0.5,
+    "cy": 0.0,
+    "zoom": 1.1
+   }
+  ],
+  "L2": [
+   {
+    "src": "1Drx8jPXaaU_clean.mp4",
+    "a": 2.6,
+    "b": 3.98,
+    "see": "치약 꾹 쥠",
+    "cx": 0.5,
+    "cy": 0.0,
+    "zoom": 1.1
+   }
+  ],
+  "L3": [
+   {
+    "src": "UNZQG6Wtr7k.mp4",
+    "a": 2.0,
+    "b": 3.95,
+    "see": "치약을 손으로 누름",
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   }
+  ],
+  "L4": [
+   {
+    "src": "Ry4WcQMnhWY.mp4",
+    "a": 0.0,
+    "b": 0.95,
+    "see": "벽에 붙은 디스펜서와 컵 거치대",
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "src": "1Drx8jPXaaU_clean.mp4",
+    "a": 14.5,
+    "b": 15.45,
+    "see": "본체를 벽에 거는 손",
+    "cx": 0.5,
+    "cy": 0.0,
+    "zoom": 1.1
+   }
+  ],
+  "L5": [
+   {
+    "src": "UNZQG6Wtr7k.mp4",
+    "a": 9.0,
+    "b": 10.45,
+    "see": "벽에 나란히 붙은 디스펜서",
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   }
+  ],
+  "L6": [
+   {
+    "src": "UNZQG6Wtr7k.mp4",
+    "a": 0.0,
+    "b": 1.95,
+    "see": "빈 디스펜서에 치약을 거꾸로 꽂음",
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   }
+  ],
+  "L7": [
+   {
+    "src": "UNZQG6Wtr7k.mp4",
+    "a": 4.0,
+    "b": 5.45,
+    "see": "칫솔을 대고 밈",
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   }
+  ],
+  "L8": [
+   {
+    "src": "UNZQG6Wtr7k.mp4",
+    "a": 5.5,
+    "b": 6.95,
+    "see": "칫솔 위에 치약이 나옴",
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   },
+   {
+    "src": "pBSuNfswQpY_clean.mp4",
+    "a": 1.5,
+    "b": 2.45,
+    "see": "칫솔을 대자 치약이 나옴",
+    "cx": 0.5,
+    "cy": 0.1,
+    "zoom": 1.0
+   }
+  ],
+  "L9": [
+   {
+    "src": "Ry4WcQMnhWY.mp4",
+    "a": 5.5,
+    "b": 6.95,
+    "see": "벽에 패드 붙임",
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   }
+  ],
+  "L10": [
+   {
+    "src": "Ry4WcQMnhWY.mp4",
+    "a": 7.0,
+    "b": 8.45,
+    "see": "본체를 벽에 검",
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   }
+  ],
+  "L11": [
+   {
+    "src": "pBSuNfswQpY_clean.mp4",
+    "a": 4.5,
+    "b": 5.95,
+    "see": "본체를 벽에 붙여 고정",
+    "cx": 0.5,
+    "cy": 0.1,
+    "zoom": 1.0
+   }
+  ],
+  "L12": [
+   {
+    "src": "1Drx8jPXaaU_clean.mp4",
+    "a": 11.0,
+    "b": 12.45,
+    "see": "안쪽 레버를 숟가락으로 밀자 치약 나옴",
+    "cx": 0.5,
+    "cy": 0.0,
+    "zoom": 1.1
+   }
+  ],
+  "L13": [
+   {
+    "src": "pBSuNfswQpY_clean.mp4",
+    "a": 9.0,
+    "b": 10.95,
+    "see": "칫솔을 위로 밀어 한 번 분량",
+    "cx": 0.5,
+    "cy": 0.1,
+    "zoom": 1.0
+   }
+  ],
+  "L14": [
+   {
+    "src": "UNZQG6Wtr7k.mp4",
+    "a": 7.0,
+    "b": 8.95,
+    "see": "본체 들고 어린이 치약 꽂음",
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   }
+  ],
+  "L15": [
+   {
+    "src": "Ry4WcQMnhWY.mp4",
+    "a": 9.0,
+    "b": 10.45,
+    "see": "칫솔로 밀어 치약 나옴 가까이 · 큰글 컷은 창이 1517 높이라 위 박힌 자막이 들어와 cy 0.75(y302~)",
+    "cx": 0.5,
+    "cy": 0.75,
+    "zoom": 1.0
+   }
+  ],
+  "L16": [
+   {
+    "src": "pBSuNfswQpY_clean.mp4",
+    "a": 11.0,
+    "b": 11.95,
+    "see": "앞 커버를 엶",
+    "cx": 0.5,
+    "cy": 0.1,
+    "zoom": 1.0
+   }
+  ],
+  "L17": [
+   {
+    "src": "pBSuNfswQpY_clean.mp4",
+    "a": 12.5,
+    "b": 14.3,
+    "see": "꺼낸 부품을 물에 씻음",
+    "cx": 0.5,
+    "cy": 0.1,
+    "zoom": 1.0
+   }
+  ],
+  "L18": [
+   {
+    "src": "pBSuNfswQpY_clean.mp4",
+    "a": 7.5,
+    "b": 8.95,
+    "see": "전동 칫솔을 대고 누름",
+    "cx": 0.5,
+    "cy": 0.1,
+    "zoom": 1.0
+   }
+  ],
+  "L19": [
+   {
+    "src": "Ry4WcQMnhWY.mp4",
+    "a": 1.0,
+    "b": 2.48,
+    "see": "칫솔을 대고 밀기",
+    "cx": 0.5,
+    "cy": 0.5,
+    "zoom": 1.0
+   }
+  ],
+  "L20": [
+   {
+    "src": "pBSuNfswQpY_clean.mp4",
+    "a": 6.0,
+    "b": 7.45,
+    "see": "두 개 나란히 붙은 디스펜서에 치약 꽂기",
+    "cx": 0.5,
+    "cy": 0.1,
+    "zoom": 1.0
+   }
+  ],
+  "L21": [
+   {
+    "src": "1Drx8jPXaaU_clean.mp4",
+    "a": 0.5,
+    "b": 1.45,
+    "see": "전동 칫솔로 밀어 치약 받음",
+    "cx": 0.5,
+    "cy": 0.0,
+    "zoom": 1.1
+   },
+   {
+    "src": "1Drx8jPXaaU_clean.mp4",
+    "a": 4.05,
+    "b": 5.1,
+    "see": "뚜껑 없는 치약을 꽂음",
+    "cx": 0.5,
+    "cy": 0.0,
+    "zoom": 1.1
+   }
+  ]
+ }
+}

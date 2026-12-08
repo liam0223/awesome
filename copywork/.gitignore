@@ -16,3 +16,5 @@ _look/
 _ov/
 _tear/
 src/
+*_bak_*
+_work_ep*

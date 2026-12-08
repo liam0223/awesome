@@ -21,6 +21,8 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("ep"); ap.add_argument("--voice", required=True); ap.add_argument("--model", default="eleven_multilingual_v2")
     ap.add_argument("--stability", type=float, default=0.3); ap.add_argument("--similarity", type=float, default=0.78); ap.add_argument("--style", type=float, default=0.3); ap.add_argument("--speed", type=float, default=None)
     a = ap.parse_args()
+    sys.path.insert(0, r'C:/Users/kgari/.shortem/work/copywork/_tools'); import bench_gate as _bg   # 2026-11-18 참고 채널 결 관문(공용)
+    _bg.pre_tts(a.ep)   # 목소리 합성 전 길이 미리 재기 — 범위 밖이면 돈 쓰기 전에 멈춤
     D = json.load(open(os.path.join(a.ep, "대본.json"), encoding="utf-8"))
     for L in D["lines"]:
         if re.search(r"[/¦‖|]", L["read"]):

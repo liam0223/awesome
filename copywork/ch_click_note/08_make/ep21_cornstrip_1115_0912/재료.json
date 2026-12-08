@@ -1,0 +1,244 @@
+{
+ "src_urls": {
+  "njdYXOvrojQ": "https://www.youtube.com/shorts/njdYXOvrojQ",
+  "1-hahWWhrHg": "https://www.youtube.com/shorts/1-hahWWhrHg",
+  "2vzclnJwfhg": "https://www.youtube.com/shorts/2vzclnJwfhg",
+  "Cra9jmShd5Y": "https://www.youtube.com/shorts/Cra9jmShd5Y",
+  "-CLZjAzxIt4": "https://www.youtube.com/shorts/-CLZjAzxIt4",
+  "1q_s5plr8lk": "https://www.youtube.com/shorts/1q_s5plr8lk",
+  "DpXhBddSrc8": "https://www.youtube.com/shorts/DpXhBddSrc8"
+ },
+ "_note": "세로 1080 원본만 · N 'simple_tricks' 워터마크 delogo → _clean · C 아래 박힌 영어 자막(높이 88~93%)은 zoom 1.15 cy 0 으로 창 밖 · F 'New Trick'(위 10~17%) zoom 1.25 cy 1 · Z 주황 테두리 zoom 1.12 · K 앞치마 글자·얼굴(0~2초)은 안 씀 · H 0~4초(빨간 X 그림)·7.3~8.4(COLOUR YELLOW 글자) 안 씀 · F 'New Trick'(위 10.7~16.3%) 은 zoom 1.0 cy 0.72(창 위 17%) 로 창 밖 · ✅ 그림(8.4초~) 안 씀",
+ "lines": {
+  "T": [
+   {
+    "src": "_thumb.mp4",
+    "a": 0,
+    "b": 2,
+    "see": "썸네일 정지 컷 — N 3.0초(노란 분리기를 옥수수에 끼워 밀고 알이 접시에 쌓임)",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5,
+    "dur": 0.7
+   },
+   {
+    "src": "-CLZjAzxIt4.mp4",
+    "a": 0.1,
+    "b": 2.0,
+    "see": "노란 분리기를 옥수수에 끼워 돌림(딸기 접시)",
+    "cx": 0.5,
+    "zoom": 1.12,
+    "cy": 0.5
+   }
+  ],
+  "L1": [
+   {
+    "src": "1q_s5plr8lk.mp4",
+    "a": 5.5,
+    "b": 7.4,
+    "see": "칼로 옥수수 옆을 깎아 냄",
+    "cx": 0.5,
+    "zoom": 1.3,
+    "cy": 0.75
+   }
+  ],
+  "L2": [
+   {
+    "src": "1q_s5plr8lk.mp4",
+    "a": 9.6,
+    "b": 11.4,
+    "see": "칼질에 알 덩어리가 떨어져 나감",
+    "cx": 0.5,
+    "zoom": 1.15,
+    "cy": 0.7
+   }
+  ],
+  "L3": [
+   {
+    "src": "DpXhBddSrc8.mp4",
+    "a": 5.2,
+    "b": 7.4,
+    "see": "포크로 알을 하나씩 떼어 냄(포크 보임)",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.72
+   }
+  ],
+  "L4": [
+   {
+    "src": "DpXhBddSrc8.mp4",
+    "a": 2.4,
+    "b": 4.6,
+    "see": "포크로 떼어 낸 알 몇 개뿐",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.72
+   }
+  ],
+  "L5": [
+   {
+    "src": "Cra9jmShd5Y.mp4",
+    "a": 0.0,
+    "b": 2.0,
+    "see": "손으로 분리기를 옥수수에 돌림(흰 그릇)",
+    "cx": 0.5,
+    "zoom": 1.15,
+    "cy": 0.0
+   }
+  ],
+  "L6": [
+   {
+    "src": "1-hahWWhrHg.mp4",
+    "a": 4.0,
+    "b": 6.0,
+    "see": "노란 고리 분리기를 두 손으로 들어 보임",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L7": [
+   {
+    "src": "1-hahWWhrHg.mp4",
+    "a": 8.5,
+    "b": 10.0,
+    "see": "분리기를 옥수수 위에 끼움",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L8": [
+   {
+    "src": "1-hahWWhrHg.mp4",
+    "a": 10.0,
+    "b": 12.3,
+    "see": "분리기를 쭉 밀어 내림 — 알이 그릇으로 떨어짐",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L9": [
+   {
+    "src": "njdYXOvrojQ_clean.mp4",
+    "a": 6.0,
+    "b": 8.4,
+    "see": "분리기를 밀자 알이 접시에 쌓임",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L10": [
+   {
+    "src": "1-hahWWhrHg.mp4",
+    "a": 6.0,
+    "b": 7.3,
+    "see": "고리 안쪽 톱니 금속 날 가까이",
+    "cx": 0.5,
+    "zoom": 1.15,
+    "cy": 0.5
+   }
+  ],
+  "L11": [
+   {
+    "src": "Cra9jmShd5Y.mp4",
+    "a": 2.4,
+    "b": 6.6,
+    "see": "분리기를 돌리며 알을 긁어냄",
+    "cx": 0.45,
+    "zoom": 1.3,
+    "cy": 0.0
+   }
+  ],
+  "L12": [
+   {
+    "src": "2vzclnJwfhg.mp4",
+    "a": 2.0,
+    "b": 4.4,
+    "see": "하늘색 바구니 위에서 분리기를 돌림",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L13": [
+   {
+    "src": "2vzclnJwfhg.mp4",
+    "a": 4.4,
+    "b": 7.4,
+    "see": "바구니에 알이 그대로 모임",
+    "cx": 0.5,
+    "zoom": 1.25,
+    "cy": 0.45
+   }
+  ],
+  "L14": [
+   {
+    "src": "2vzclnJwfhg.mp4",
+    "a": 0.0,
+    "b": 2.0,
+    "see": "옥수수에 분리기를 끼워 돌리기 시작",
+    "cx": 0.5,
+    "zoom": 1.35,
+    "cy": 0.3
+   }
+  ],
+  "L15": [
+   {
+    "src": "njdYXOvrojQ_clean.mp4",
+    "a": 12.4,
+    "b": 14.3,
+    "see": "알 다 떼고 심만 남은 옥수수 + 열린 분리기",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L16": [
+   {
+    "src": "njdYXOvrojQ_clean.mp4",
+    "a": 14.5,
+    "b": 16.0,
+    "see": "접시의 알을 지퍼백에 담음",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L17": [
+   {
+    "src": "njdYXOvrojQ_clean.mp4",
+    "a": 16.0,
+    "b": 17.8,
+    "see": "지퍼백을 냉동실 칸에 넣음",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L18": [
+   {
+    "src": "1-hahWWhrHg.mp4",
+    "a": 14.0,
+    "b": 15.4,
+    "see": "그릇의 알을 손으로 한 줌 집음",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L19": [
+   {
+    "src": "-CLZjAzxIt4.mp4",
+    "a": 2.15,
+    "b": 3.9,
+    "see": "알이 다 떨어지고 심만 남음(딸기 접시)",
+    "cx": 0.5,
+    "zoom": 1.3,
+    "cy": 0.4
+   }
+  ]
+ }
+}

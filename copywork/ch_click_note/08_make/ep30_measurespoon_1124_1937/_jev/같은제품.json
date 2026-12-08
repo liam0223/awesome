@@ -1,0 +1,58 @@
+{
+ "mode": "yesno",
+ "via": "jev",
+ "model": "jev-1.14.0",
+ "results": [
+  {
+   "id": "A_stephaniegrime",
+   "question": "원본 속 제품이 쿠팡 상품과 같은 제품(모양·색·쓰임)인가?",
+   "context": "쿠팡 9344371100: 3-in-1 평면 접이식 실리콘 계량스푼 — 길쭉한 납작한 판(검정)에 접는 선이 있고, 접으면 끝이 삼각 스푼 모양이 됨, 판 2개(큰 것·작은 것). / 원본 A: 초록 길쭉한 납작한 판 2개(큰·작은)에 사선 접는 선, 손으로 접어 삼각 스푼을 만들어 간장·꿀을 받고, 펴서 그릇에 쓱 밀어 넣음, 물로 씻음",
+   "p_yes": 0.22,
+   "jev": "no",
+   "claude": "yes",
+   "agree": false,
+   "note": "Claude 판단과 다름 (Claude=yes, jev=no) — 두 후보를 한 번 더 보고 고르세요"
+  },
+  {
+   "id": "B_toklife",
+   "question": "원본 속 제품이 쿠팡 상품과 같은 제품(모양·색·쓰임)인가?",
+   "context": "쿠팡: 위와 같음. / 원본 B: 검정 길쭉한 납작한 판 2개, 접으면 삼각 스푼, 기름을 받아 그릇에 붓고 판을 폄 — 색까지 쿠팡 사진과 같음",
+   "p_yes": 0.9,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "C_simplysarahhart",
+   "question": "원본 속 제품이 쿠팡 상품과 같은 제품(모양·색·쓰임)인가?",
+   "context": "쿠팡: 위와 같음. / 원본 C: 파랑 납작한 판을 접어 스푼으로 고기 위에 양념을 부음, 펴서 밀어 씀, 냉장고에 자석으로 붙음",
+   "p_yes": 0.28,
+   "jev": "no",
+   "claude": "yes",
+   "agree": false,
+   "note": "Claude 판단과 다름 (Claude=yes, jev=no) — 두 후보를 한 번 더 보고 고르세요"
+  },
+  {
+   "id": "D_icreateugc",
+   "question": "원본 속 제품이 쿠팡 상품과 같은 제품(모양·색·쓰임)인가?",
+   "context": "쿠팡: 위와 같음. / 원본 D: 빨강 납작한 판을 접어 삼각 스푼, 땅콩버터를 판에서 쓱 밀어 냄, 물로 씻음, 서랍에 납작하게 넣음 · 상자에 상표 글자(그 구간 안 씀)",
+   "p_yes": 0.49,
+   "jev": "no",
+   "claude": "yes",
+   "agree": false,
+   "note": "Claude 판단과 다름 (Claude=yes, jev=no) — 두 후보를 한 번 더 보고 고르세요"
+  }
+ ],
+ "disagree": [
+  "A_stephaniegrime",
+  "C_simplysarahhart",
+  "D_icreateugc"
+ ],
+ "usage": {
+  "input_tokens": 840,
+  "output_tokens": 88
+ },
+ "at": "2026-11-24T18:43:33",
+ "channel": "클릭노트"
+}

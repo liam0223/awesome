@@ -1,0 +1,24 @@
+{
+ "mode": "yesno",
+ "via": "jev",
+ "model": "jev-1.14.0",
+ "results": [
+  {
+   "id": "L18",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 닦던 수고는 / 화면: 얼룩진 안경을 손에 들고 세척기 통 물에 넣음 (다음 줄: 이제 넣고 누르면 끝이라는 거)",
+   "p_yes": 0.8,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  }
+ ],
+ "disagree": [],
+ "usage": {
+  "input_tokens": 372,
+  "output_tokens": 23
+ },
+ "at": "2026-11-26T23:24:56",
+ "channel": "클릭노트"
+}

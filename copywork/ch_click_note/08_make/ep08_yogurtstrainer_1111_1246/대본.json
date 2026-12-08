@@ -1,0 +1,216 @@
+{
+ "slug": "click_note_ep08_yogurtstrainer",
+ "brand": "클릭노트",
+ "pan": "클릭노트판",
+ "title_card": {
+  "lines": [
+   "줄줄 흐르던 요거트",
+   "꾸덕하게 만든 발명품"
+  ],
+  "box": "요거트 꾸덕하게 만든 발명품?"
+ },
+ "top_title": [
+  "요거트 꾸덕하게 만든 발명품?"
+ ],
+ "forbidden_words": [
+  "InstaCuppa",
+  "인스타쿠파",
+  "LUXEHOME",
+  "럭스홈",
+  "홈플래닛",
+  "요거지니",
+  "그릭홀릭",
+  "밀크루",
+  "로이첸",
+  "요거잇",
+  "하루잇",
+  "Homeessentials",
+  "KEESOO",
+  "Sakshi",
+  "이븐쇼핑"
+ ],
+ "facts": {
+  "f1": "네모난 투명 통 + 그물망 창이 난 흰 거름 틀 + 뚜껑 — 재료 G 2~4초 · U 8~19초 · L 0~8초 · 쿠팡 상품명 '유청분리 그릭요거트 메이커 1.2L'(2026-11-11)",
+  "f2": "거름 틀에 요거트를 붓고 뚜껑 덮어 냉장고에 넣음 — U 12~15초 · G 5~6초('Pour in yogurt') · G 9~10초('Close the lid and refrigerate')",
+  "f3": "물(유청)이 아래 통으로 빠짐 — G 7~8초('The whey separates beautifully!') · L 8초(아래 노란 물) · U 24~31초(옆 통에 연두빛 물)",
+  "f4": "꺼내면 숟가락으로 뜰 만큼 꾸덕해짐 — U 27~30초 · G 11~15초('Thick & creamy Greek yogurt') · L 9~11초",
+  "f5": "만드는 시간·용량 숫자·효능(건강·단백질)·금액은 말하지 않음 · 끝 줄은 첫 불편(묽어서 줄줄)을 되받는 말"
+ },
+ "viral_tags": [
+  "바이럴",
+  "해외바이럴"
+ ],
+ "lines": [
+  {
+   "id": "T",
+   "layer": "제목",
+   "display": "줄줄 흐르던 요거트 / 꾸덕하게 만든 발명품",
+   "read": "줄줄 흐르던 요거트 꾸덕하게 만든 발명품",
+   "role": "훅"
+  },
+  {
+   "id": "L1",
+   "layer": "해설",
+   "display": "집에서 만든 요거트는",
+   "read": "집에서 만든 요거트는",
+   "role": "다리"
+  },
+  {
+   "id": "L2",
+   "layer": "해설",
+   "display": "숟가락만 대도",
+   "read": "숟가락만 대도",
+   "role": "다리"
+  },
+  {
+   "id": "L3",
+   "layer": "해설",
+   "display": "줄줄 흘러내리던 거",
+   "read": "줄줄 흘러내리던 거",
+   "role": "다리"
+  },
+  {
+   "id": "L4",
+   "layer": "해설",
+   "display": "이건 그 유명한 바로",
+   "read": "이건 그 유명한 바로",
+   "role": "공개"
+  },
+  {
+   "id": "L5",
+   "layer": "해설",
+   "display": "그릭요거트 메이커",
+   "read": "그릭요거트 메이커",
+   "role": "공개",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": "메이커",
+     "why": "제품 처음 드러남"
+    }
+   ]
+  },
+  {
+   "id": "L5b",
+   "layer": "해설",
+   "display": "이게 진짜 신기한 게",
+   "read": "이게 진짜 신기한 게",
+   "role": "이음"
+  },
+  {
+   "id": "L6",
+   "layer": "해설",
+   "display": "거름 틀에 요거트를 쭉 붓고",
+   "read": "거름 틀에 요거트를 쭉 붓고",
+   "role": "본문",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": "쭉",
+     "why": "요거트 부음"
+    }
+   ]
+  },
+  {
+   "id": "L7",
+   "layer": "해설",
+   "display": "뚜껑 덮어 냉장고에 넣으면",
+   "read": "뚜껑 덮어 냉장고에 넣으면",
+   "role": "본문"
+  },
+  {
+   "id": "L8",
+   "layer": "해설",
+   "display": "물만 쏙 빠진다는데",
+   "read": "물만 쏙 빠진다는데",
+   "role": "본문"
+  },
+  {
+   "id": "L9",
+   "layer": "해설",
+   "display": "게다가 틀을 쓱 들어 보면",
+   "read": "게다가 틀을 쓱 들어 보면",
+   "role": "이음"
+  },
+  {
+   "id": "L10",
+   "layer": "해설",
+   "display": "아래엔 맑은 물만 남고",
+   "read": "아래엔 맑은 물만 남고",
+   "role": "본문"
+  },
+  {
+   "id": "L11",
+   "layer": "큰글",
+   "display": "진짜 미친 포인트는",
+   "read": "진짜 미친 포인트는",
+   "role": "고조"
+  },
+  {
+   "id": "L12",
+   "layer": "해설",
+   "display": "숟가락이 푹 꽂힐 만큼",
+   "read": "숟가락이 푹 꽂힐 만큼",
+   "role": "고조"
+  },
+  {
+   "id": "L13",
+   "layer": "해설",
+   "display": "꾸덕꾸덕해진다는 거",
+   "read": "꾸덕꾸덕해진다는 거",
+   "role": "고조"
+  },
+  {
+   "id": "L14",
+   "layer": "해설",
+   "display": "이제 줄줄 흐르는 요거트",
+   "read": "이제 줄줄 흐르는 요거트",
+   "role": "끝"
+  },
+  {
+   "id": "L15",
+   "layer": "해설",
+   "display": "다시 볼 일 없다는데",
+   "read": "다시 볼 일 없다는데",
+   "role": "끝",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": "없다는데",
+     "why": "끝 줄 마무리"
+    }
+   ]
+  }
+ ],
+ "src_note": "세로 원본 4편",
+ "vary": {
+  "seed": 1642719639,
+  "sfx_pack": "pack19",
+  "insert": "그 유명한",
+  "big_fx": "shake",
+  "big_sfx": {
+   "pack": "pack10",
+   "kind": "dung"
+  },
+  "word_fx": "glow",
+  "enter": {
+   "L1": "riseClip",
+   "L2": "trackIn",
+   "L3": "jelly",
+   "L4": "overPopBig",
+   "L5": "overPop",
+   "L5b": "popBounce",
+   "L6": "glPop",
+   "L7": "slide",
+   "L8": "grow",
+   "L9": "wide",
+   "L10": "pop",
+   "L11": "shake",
+   "L12": "drop",
+   "L13": "slam",
+   "L14": "typing",
+   "L15": "fade"
+  },
+  "why": "회원지시 2026-11-08 — 편마다 랜덤"
+ }
+}

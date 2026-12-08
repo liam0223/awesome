@@ -1,0 +1,27 @@
+{
+ "mode": "thumb",
+ "item": "베개 스피커",
+ "via": "jev",
+ "model": "jev-1.14.0",
+ "second": 3.5,
+ "description": "원본 D 3.5초 — 흰 테두리 회색 천 원반을 손에 들어 화면 가운데 크게 보임, 시계 숫자·앞쪽 버튼 다섯 개 보임, 글자 없음",
+ "pick_p": 0.97,
+ "confidence": 0.96,
+ "probabilities": {
+  "3.5": 0.97,
+  "8.4": 0.0,
+  "3.4": 0.0,
+  "8.5": 0.03,
+  "8.2": 0.0,
+  "23.0": 0.0
+ },
+ "usage": {
+  "input_tokens": 965,
+  "output_tokens": 66
+ },
+ "claude": "3.5",
+ "agree": true,
+ "note": "Claude 판단과 같음 (3.5초)",
+ "at": "2026-11-23T23:55:12",
+ "channel": "클릭노트"
+}

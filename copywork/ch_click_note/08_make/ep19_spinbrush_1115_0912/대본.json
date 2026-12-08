@@ -1,0 +1,241 @@
+{
+ "slug": "click_note_ep19_spinbrush",
+ "brand": "클릭노트",
+ "pan": "클릭노트판",
+ "title_card": {
+  "lines": [
+   "허리 안 굽히고",
+   "욕실 청소 끝?"
+  ],
+  "box": "알아서 도는 청소솔?"
+ },
+ "top_title": [
+  "알아서 도는 청소솔?"
+ ],
+ "forbidden_words": [
+  "HOTO",
+  "호토",
+  "Amazon",
+  "아마존",
+  "Ryobi",
+  "Dovety"
+ ],
+ "facts": {
+  "f1": "욕조 찌든 때·조리대 얼룩 — 재료 B(BmgQCoxPj_o) 0~2 · 21~23",
+  "f2": "전동으로 솔이 돌아감 · 솔(헤드) 바꿔 끼움 — B 6~10 · 14 · 37~39 · 공식 채널 제목 'Electric Spin Scrubber' · 무선 — 쿠팡 상품명 '무선 청소솔세트'",
+  "f3": "손잡이(연장봉) 늘려 허리 안 굽힘 — L(lJFDdunCtRo) 제목 'extension rod = no bending' · P(PQCt1qJO84Q) 1~4",
+  "f4": "방수 — 쿠팡 상품명 'IPX7'(9818535421 · 2026-11-15) · 등급 숫자·물속 시간은 말하지 않음",
+  "f5": "오븐·바닥·벽·욕조 — J(j00RqIFgTNA) 제목 'Oven, floors, walls, or bath' · 창틀·바깥 — P 제목 'window seams, and exteriors'",
+  "f6": "싱크대 — B 제목 'sinks' · B 42~45 · 회전수·배터리·금액은 말하지 않음"
+ },
+ "viral_tags": [
+  "바이럴",
+  "해외바이럴"
+ ],
+ "lines": [
+  {
+   "id": "T",
+   "layer": "제목",
+   "display": "허리 안 굽히고 / 욕실 청소 끝?",
+   "read": "허리 안 굽히고 욕실 청소 끝?",
+   "role": "훅"
+  },
+  {
+   "id": "L1",
+   "layer": "해설",
+   "display": "욕조 바닥에 눌어붙은 찌든 때",
+   "read": "욕조 바닥에 눌어붙은 찌든 때",
+   "role": "다리"
+  },
+  {
+   "id": "L2",
+   "layer": "해설",
+   "display": "조리대 구석구석 낀 얼룩까지",
+   "read": "조리대 구석구석 낀 얼룩까지",
+   "role": "다리"
+  },
+  {
+   "id": "L3",
+   "layer": "해설",
+   "display": "매번 손으로 박박 문지르던 거",
+   "read": "매번 손으로 박박 문지르던 거",
+   "role": "다리"
+  },
+  {
+   "id": "L4",
+   "layer": "해설",
+   "display": "이건 그 유명한 바로",
+   "read": "이건 그 유명한 바로",
+   "role": "공개"
+  },
+  {
+   "id": "L5",
+   "layer": "해설",
+   "display": "혼자 빙빙 도는 무선 전동 청소솔",
+   "read": "혼자 빙빙 도는 무선 전동 청소솔",
+   "role": "공개",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": "청소솔",
+     "why": "제품 처음 드러남"
+    }
+   ]
+  },
+  {
+   "id": "L6",
+   "layer": "해설",
+   "display": "솔 끼우고 버튼만 누르면",
+   "read": "솔 끼우고 버튼만 누르면",
+   "role": "본문"
+  },
+  {
+   "id": "L7",
+   "layer": "해설",
+   "display": "욕조 바닥을 쓱쓱 문지르고",
+   "read": "욕조 바닥을 쓱쓱 문지르고",
+   "role": "본문",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": "쓱쓱",
+     "why": "문지름"
+    }
+   ]
+  },
+  {
+   "id": "L8",
+   "layer": "해설",
+   "display": "구석은 뾰족한 솔로 착",
+   "read": "구석은 뾰족한 솔로 착",
+   "role": "본문"
+  },
+  {
+   "id": "L9",
+   "layer": "해설",
+   "display": "손잡이를 쭉 늘리면 벽 위까지",
+   "read": "손잡이를 쭉 늘리면 벽 위까지",
+   "role": "본문",
+   "sfx": [
+    {
+     "kind": "pop",
+     "at": "쭉",
+     "why": "늘림"
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "layer": "해설",
+   "display": "허리 굽힐 일이 없다는데",
+   "read": "허리 굽힐 일이 없다는데",
+   "role": "본문"
+  },
+  {
+   "id": "L11",
+   "layer": "해설",
+   "display": "게다가 물 닿아도 되는 방수라",
+   "read": "게다가 물 닿아도 되는 방수라",
+   "role": "본문"
+  },
+  {
+   "id": "L12",
+   "layer": "해설",
+   "display": "물로 바로 헹궈 쓰면 끝",
+   "read": "물로 바로 헹궈 쓰면 끝",
+   "role": "본문"
+  },
+  {
+   "id": "L13",
+   "layer": "큰글",
+   "display": "진짜 미친 포인트는",
+   "read": "진짜 미친 포인트는",
+   "role": "고조"
+  },
+  {
+   "id": "L14",
+   "layer": "해설",
+   "display": "솔만 바꾸면 오븐 유리에",
+   "read": "솔만 바꾸면 오븐 유리에",
+   "role": "고조"
+  },
+  {
+   "id": "L15",
+   "layer": "해설",
+   "display": "부엌 나무 바닥도",
+   "read": "부엌 나무 바닥도",
+   "role": "고조"
+  },
+  {
+   "id": "L16",
+   "layer": "해설",
+   "display": "창틀 틈새까지",
+   "read": "창틀 틈새까지",
+   "role": "고조"
+  },
+  {
+   "id": "L17",
+   "layer": "해설",
+   "display": "바깥 타일도 쓱쓱",
+   "read": "바깥 타일도 쓱쓱",
+   "role": "고조"
+  },
+  {
+   "id": "L18",
+   "layer": "해설",
+   "display": "싱크대 얼룩까지 다 된다는 거",
+   "read": "싱크대 얼룩까지 다 된다는 거",
+   "role": "고조"
+  },
+  {
+   "id": "L19",
+   "layer": "해설",
+   "display": "이제 청소 핑계는 없다는데",
+   "read": "이제 청소 핑계는 없다는데",
+   "role": "끝",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": "없다는데",
+     "why": "끝 줄 마무리"
+    }
+   ]
+  }
+ ],
+ "src_note": "세로 원본 4편(B·P·J·L 모두 공식 채널 1080×1920) — 박힌 자막 없는 구간만",
+ "title_why": "회원 2026-11-14 '썸네일 문구와 제목이 간결하고 짧고 궁금하게' · 2026-11-15 '더 길게·풍성하게'(15~20줄)",
+ "vary": {
+  "seed": 545007929,
+  "sfx_pack": "pack01",
+  "insert": "그 유명한",
+  "big_fx": "zoom_punch",
+  "big_sfx": {
+   "pack": "pack11",
+   "kind": "dung"
+  },
+  "word_fx": "underline",
+  "enter": {
+   "L1": "overPop",
+   "L2": "shake",
+   "L3": "rise",
+   "L4": "glPop",
+   "L5": "slam",
+   "L6": "riseClip",
+   "L7": "blurUp",
+   "L8": "grow",
+   "L9": "fade",
+   "L10": "typing",
+   "L11": "drop",
+   "L12": "wide",
+   "L13": "overPopBig",
+   "L14": "pop",
+   "L15": "popBounce",
+   "L16": "jelly",
+   "L17": "glPop",
+   "L18": "drop",
+   "L19": "slide"
+  },
+  "why": "회원지시 2026-11-08 — 편마다 랜덤",
+  "enter_note": "L3 trackIn → rise(enter_fx trackIn ValueError 버그 피함 — ep11 과 같음)"
+ }
+}

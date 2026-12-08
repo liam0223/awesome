@@ -259,9 +259,12 @@ def main():
     plan = []
     for i, r in enumerate(rows):
         segs = M["lines"][r["id"]]
-        k = len(segs); each = (r["t1"] - r["t0"]) / k; t0 = r["t0"]
+        # 컷마다 "dur"(초)를 주면 그 길이로 고정, 나머지 컷이 남은 시간을 똑같이 나눈다(표지 썸네일 정지 컷 — 회원 2026-11-11)
+        fixed = sum(s.get("dur", 0) for s in segs); nf = sum(1 for s in segs if not s.get("dur"))
+        each = (r["t1"] - r["t0"] - fixed) / max(1, nf); t0 = r["t0"]
         for s in segs:
-            plan.append({"line": r["id"], "t0": round(t0, 3), "t1": round(t0 + each, 3), **s, "big": r["kind"] == "큰글"}); t0 += each
+            d = s.get("dur") or each
+            plan.append({"line": r["id"], "t0": round(t0, 3), "t1": round(t0 + d, 3), **s, "big": r["kind"] == "큰글"}); t0 += d
     prev_end = {}
     for c in plan:
         src = os.path.join(ep, "src", c["src"])
@@ -294,8 +297,11 @@ def main():
         for c2 in plan[i + 1:]:
             if c1["src"] != c2["src"] or c1["line"] == c2["line"]: continue
             adj = abs([r["id"] for r in rows].index(c1["line"]) - [r["id"] for r in rows].index(c2["line"])) == 1
-            if not adj and c1["a"] - 3 < c2["b_used"] and c2["a"] < c1["b_used"] + 3:
+            OM = P["source"].get("overlap_margin", 3)   # 판에서 바꿀 수 있게(2026-11-14 ep10 — 재료 한 편 18초뿐이라 겹침 0 · 여유 0.05초)
+            if not adj and c1["a"] - OM < c2["b_used"] and c2["a"] < c1["b_used"] + OM:
                 raise SystemExit(f"멈춤: 같은 원본 ±3초 중복 {c1['src']} {c1['line']} {c1['a']}~{c1['b_used']} / {c2['line']} {c2['a']}~{c2['b_used']}")
+    sys.path.insert(0, r'C:/Users/kgari/.shortem/work/copywork/_tools'); import bench_gate as _bg   # 2026-11-18 참고 채널 결 관문(공용)
+    _bg.plan(P, plan, total, ep, log)   # 굽기 전: 길이·컷 중앙을 참고 채널과 견줌
     # ---- 프레임 합성 → 인코딩 ----
     raw_v = os.path.join(ep, "_video.mp4")
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1080x1920", "-r", str(FPS), "-i", "-",

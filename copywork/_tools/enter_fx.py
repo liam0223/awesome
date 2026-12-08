@@ -189,7 +189,9 @@ def draw(canvas, layer, band, us, M, u, em, clip_box=None):
             top_cut = max(0, hi - Y); bot = min(pc.height, lo - Y)
             if bot <= top_cut: continue
             pc = pc.crop((0, top_cut, pc.width, bot)); Y += top_cut
-        if X >= canvas.width or Y >= canvas.height: continue
+        # 화면 밖으로 완전히 나간 조각은 건너뛴다 — 퍼지는 효과(trackIn 등)에서 왼쪽·위로 다 나간 글자를 자르면
+        # 잘라낼 범위가 거꾸로 되어 멈췄다(ep30·ep31·ep32 세 번 · 2026-12-09 뿌리 수리)
+        if X >= canvas.width or Y >= canvas.height or X + pc.width <= 0 or Y + pc.height <= 0: continue
         if X < 0: pc = pc.crop((-X, 0, pc.width, pc.height)); X = 0
         if Y < 0: pc = pc.crop((0, -Y, pc.width, pc.height)); Y = 0
         if pc.width > 0 and pc.height > 0: canvas.alpha_composite(pc, (X, Y))

@@ -1,0 +1,57 @@
+{
+ "mode": "yesno",
+ "via": "jev",
+ "model": "jev-1.14.0",
+ "results": [
+  {
+   "id": "A_YF_zy97V3SM",
+   "question": "원본 속 제품이 쿠팡 상품과 같은 제품(모양·색·쓰임)인가?",
+   "context": "쿠팡 9523544930: 손바닥만 한 둥근 원반, 위는 하늘색 천, 아래쪽에 흰 플라스틱 띠와 버튼, 베개 밑에 넣는 수면 스피커. / 원본 A: 남색 천을 씌운 둥근 원반, 아래쪽에 흰 띠(버튼), 손으로 들고 침대 베개 밑에 밀어 넣음",
+   "p_yes": 0.43,
+   "jev": "no",
+   "claude": "yes",
+   "agree": false,
+   "note": "Claude 판단과 다름 (Claude=yes, jev=no) — 두 후보를 한 번 더 보고 고르세요"
+  },
+  {
+   "id": "B_kd0SR8aaMas",
+   "question": "원본 속 제품이 쿠팡 상품과 같은 제품(모양·색·쓰임)인가?",
+   "context": "쿠팡: 위와 같음. / 원본 B: 흰 시트 위에 놓인 남색 둥근 원반(흰 띠), 베개를 들추면 그 밑에 원반이 있음 — A 와 같은 올린이",
+   "p_yes": 0.75,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "C_bLZWyyjL3wU",
+   "question": "원본 속 제품이 쿠팡 상품과 같은 제품(모양·색·쓰임)인가?",
+   "context": "쿠팡: 위와 같음. / 원본 C: 회색 천 원반, 아래쪽 흰 띠에 버튼 다섯 개, 옆면에 충전 단자, 손으로 베개 밑에 넣음 · 사람이 베고 누우면 베개 밑 원반이 빛남",
+   "p_yes": 0.29,
+   "jev": "no",
+   "claude": "yes",
+   "agree": false,
+   "note": "Claude 판단과 다름 (Claude=yes, jev=no) — 두 후보를 한 번 더 보고 고르세요"
+  },
+  {
+   "id": "D_oyL_K09dM3c",
+   "question": "원본 속 제품이 쿠팡 상품과 같은 제품(모양·색·쓰임)인가?",
+   "context": "쿠팡: 위와 같음. / 원본 D: C 와 같은 올린이 — 회색 천 원반, 흰 띠에 버튼과 시계 숫자 표시, 베개 밑에 넣고 베고 누움",
+   "p_yes": 0.67,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  }
+ ],
+ "disagree": [
+  "A_YF_zy97V3SM",
+  "C_bLZWyyjL3wU"
+ ],
+ "usage": {
+  "input_tokens": 800,
+  "output_tokens": 107
+ },
+ "at": "2026-11-23T23:50:41",
+ "channel": "클릭노트"
+}

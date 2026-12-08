@@ -1,0 +1,36 @@
+{
+ "mode": "pick",
+ "criterion": "처음 보면 '이게 돼?' 싶은 신기템, 쿠팡 판매, 바이럴 조회 큼, 세로 원본 3편 이상, 안 만든 제품·쓰임",
+ "context": "",
+ "via": "jev",
+ "model": "jev-1.14.0",
+ "pick": "tornado_firepit",
+ "description": "토네이도 불멍 화로대 — 은색 원통 화로에 펠릿·장작을 넣고 불을 붙이면 불꽃이 회오리(꽈배기)처럼 꼬여 솟음. 바이럴 이븐쇼핑 쇼츠 402,983회(yt-dlp 실측) · 쿠팡 검색 10건(토네이도 화로대 여러 판매처, 은색 원통 같은 꼴) · 같은 꼴 세로 원본 3편(위 띠만 있는 쇼핑 쇼츠, 영상 창 1080폭) · 만든제품 29편 중 캠핑 2편(발전기·접이식 버너)과 쓰임 다름(불멍·장작 화로)",
+ "pick_p": 1.0,
+ "confidence": 1.0,
+ "probabilities": {
+  "tornado_firepit": 1.0,
+  "solo_fire_pit_big": 0.0,
+  "ethanol_table_fire": 0.0
+ },
+ "candidates": {
+  "tornado_firepit": {
+   "description": "토네이도 불멍 화로대 — 은색 원통 화로에 펠릿·장작을 넣고 불을 붙이면 불꽃이 회오리(꽈배기)처럼 꼬여 솟음. 바이럴 이븐쇼핑 쇼츠 402,983회(yt-dlp 실측) · 쿠팡 검색 10건(토네이도 화로대 여러 판매처, 은색 원통 같은 꼴) · 같은 꼴 세로 원본 3편(위 띠만 있는 쇼핑 쇼츠, 영상 창 1080폭) · 만든제품 29편 중 캠핑 2편(발전기·접이식 버너)과 쓰임 다름(불멍·장작 화로)"
+  },
+  "solo_fire_pit_big": {
+   "description": "연기 적은 큰 스테인리스 화로(마당용) — 세로 원본 1편, 쿠팡 있음, 바이럴 근거 약함"
+  },
+  "ethanol_table_fire": {
+   "description": "탁자용 에탄올 불멍 유리 화로 — 쿠팡 있음, 세로 원본 거의 없음, 바이럴 근거 1천회대"
+  }
+ },
+ "claude": "tornado_firepit",
+ "agree": true,
+ "note": "Claude 판단과 같음 (tornado_firepit) — 그대로 진행",
+ "usage": {
+  "input_tokens": 974,
+  "output_tokens": 55
+ },
+ "at": "2026-11-24T19:09:52",
+ "channel": "클릭노트"
+}

@@ -1,0 +1,26 @@
+{
+ "mode": "thumb",
+ "item": "초음파 안경 세척기",
+ "via": "jev",
+ "model": "jev-1.14.0",
+ "second": 7.6,
+ "description": "A 7.6초 — 흰 타원 세척기 통 물속에 갈색 테 안경이 크게 담김, 회색 뚜껑 열림, 손 없음(아래 박힌 자막은 창 밖)",
+ "pick_p": 0.98,
+ "confidence": 0.98,
+ "probabilities": {
+  "7.6": 0.98,
+  "1.8": 0.02,
+  "0.6": 0.0,
+  "3.6": 0.0,
+  "0.2": 0.0
+ },
+ "usage": {
+  "input_tokens": 807,
+  "output_tokens": 58
+ },
+ "claude": "7.6",
+ "agree": true,
+ "note": "Claude 판단과 같음 (7.6초)",
+ "at": "2026-11-26T23:22:54",
+ "channel": "클릭노트"
+}

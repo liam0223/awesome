@@ -1,0 +1,44 @@
+{
+ "mode": "yesno",
+ "via": "jev",
+ "model": "jev-1.14.0",
+ "results": [
+  {
+   "id": "A_slvoKYJBdG4",
+   "question": "원본 속 제품이 쿠팡 상품과 같은 제품(모양·색·쓰임)인가?",
+   "context": "쿠팡 6790431545: 손바닥 길이의 납작한 검은 직사각 상자, 윗면이 화면이라 흰 숫자가 켜지고 앞유리에 속도 숫자가 비침, USB 선, GPS HUD. / 원본 A: 납작한 검은 직사각 상자를 USB 에 꽂고 대시보드에 올리면 윗면 흰 숫자가 앞유리에 0·18·26·36 으로 비침",
+   "p_yes": 0.94,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "B_TIjHxx24v3Y",
+   "question": "원본 속 제품이 쿠팡 상품과 같은 제품(모양·색·쓰임)인가?",
+   "context": "쿠팡: 위와 같음. / 원본 B: A 와 같은 올린이·같은 상자 — 대시보드 위 납작한 검은 상자, 주행 중 앞유리에 19·21 비침",
+   "p_yes": 0.94,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "C_r5ac_aZ0QI",
+   "question": "원본 속 제품이 쿠팡 상품과 같은 제품(모양·색·쓰임)인가?",
+   "context": "쿠팡: 위와 같음. / 원본 C: 낮 주행, 대시보드 위에 놓인 납작한 검은 직사각 상자, 앞유리에 희미한 사각 반사, 제목 '중국산 HUD 직접 써봄'",
+   "p_yes": 0.89,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  }
+ ],
+ "disagree": [],
+ "usage": {
+  "input_tokens": 694,
+  "output_tokens": 78
+ },
+ "at": "2026-11-24T01:52:36",
+ "channel": "클릭노트"
+}

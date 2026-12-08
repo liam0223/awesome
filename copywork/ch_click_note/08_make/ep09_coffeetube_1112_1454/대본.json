@@ -1,0 +1,200 @@
+{
+ "slug": "click_note_ep09_coffeetube",
+ "brand": "클릭노트",
+ "pan": "클릭노트판",
+ "title_card": {
+  "lines": [
+   "커피를 치약처럼",
+   "짜서 마시는 발명품"
+  ],
+  "box": "커피를 치약처럼 짜서 마시는 발명품?"
+ },
+ "top_title": [
+  "커피를 치약처럼 짜서 마시는 발명품?"
+ ],
+ "forbidden_words": [
+  "NoNormal",
+  "No normal",
+  "노노멀",
+  "노노말",
+  "nonormal",
+  "꿀템로그",
+  "kooltemlog"
+ ],
+ "facts": {
+  "f1": "치약 같은 튜브에 꾸덕하게 농축한 커피가 들어 있음 — 재료 V 0~2초(접시에 꾸덕하게 떨어짐) · K 5초 'It's a concentrate.' · 쿠팡 상품명 '커피 페이스트 100g 짜먹는 커피 캠핑 아웃도어 야외용'(2026-11-12)",
+  "f2": "컵에 조금 짜고 물을 부어 저으면 커피 — V 21~31초 · G 36~41초 · T 44초 'Serving = 1tsp (5g)'",
+  "f3": "튜브 하나로 20잔 — K 10~11초 '20 cups per tube' · 참고 릴스 설명 '튜브 하나로 무려 20잔'",
+  "f4": "캠핑·산행에 들고 감 — G 전체(산행·버너) · K 0~3초 'The best camp coffee comes in a tube.'",
+  "f5": "맛 평가·금액·카페인·건강 효능은 말하지 않음 · 끝 줄은 첫 불편(캠핑 커피 짐)을 되받는 말"
+ },
+ "viral_tags": [
+  "바이럴",
+  "해외바이럴"
+ ],
+ "lines": [
+  {
+   "id": "T",
+   "layer": "제목",
+   "display": "커피를 치약처럼 / 짜서 마시는 발명품",
+   "read": "커피를 치약처럼 짜서 마시는 발명품",
+   "role": "훅"
+  },
+  {
+   "id": "L1",
+   "layer": "해설",
+   "display": "캠핑 가서 커피 한 잔 마시려면",
+   "read": "캠핑 가서 커피 한 잔 마시려면",
+   "role": "다리"
+  },
+  {
+   "id": "L2",
+   "layer": "해설",
+   "display": "원두에 드리퍼에 주전자까지",
+   "read": "원두에 드리퍼에 주전자까지",
+   "role": "다리"
+  },
+  {
+   "id": "L3",
+   "layer": "해설",
+   "display": "챙길 짐이 한가득이던 거",
+   "read": "챙길 짐이 한가득이던 거",
+   "role": "다리"
+  },
+  {
+   "id": "L4",
+   "layer": "해설",
+   "display": "이건 그 유명한 바로",
+   "read": "이건 그 유명한 바로",
+   "role": "공개"
+  },
+  {
+   "id": "L5",
+   "layer": "해설",
+   "display": "튜브 커피",
+   "read": "튜브 커피",
+   "role": "공개",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": "커피",
+     "why": "제품 처음 드러남"
+    }
+   ]
+  },
+  {
+   "id": "L6",
+   "layer": "해설",
+   "display": "치약처럼 생긴 튜브 안에",
+   "read": "치약처럼 생긴 튜브 안에",
+   "role": "본문"
+  },
+  {
+   "id": "L7",
+   "layer": "해설",
+   "display": "꾸덕한 커피가 꽉 차 있는데",
+   "read": "꾸덕한 커피가 꽉 차 있는데",
+   "role": "본문"
+  },
+  {
+   "id": "L8",
+   "layer": "해설",
+   "display": "컵에 조금 쭉 짜고",
+   "read": "컵에 조금 쭉 짜고",
+   "role": "본문",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": "쭉",
+     "why": "커피를 짬"
+    }
+   ]
+  },
+  {
+   "id": "L9",
+   "layer": "해설",
+   "display": "물만 부어 주면",
+   "read": "물만 부어 주면",
+   "role": "본문"
+  },
+  {
+   "id": "L10",
+   "layer": "해설",
+   "display": "커피 한 잔 완성이라는데",
+   "read": "커피 한 잔 완성이라는데",
+   "role": "본문"
+  },
+  {
+   "id": "L11",
+   "layer": "큰글",
+   "display": "진짜 미친 포인트는",
+   "read": "진짜 미친 포인트는",
+   "role": "고조"
+  },
+  {
+   "id": "L12",
+   "layer": "해설",
+   "display": "작은 튜브 하나로",
+   "read": "작은 튜브 하나로",
+   "role": "고조"
+  },
+  {
+   "id": "L13",
+   "layer": "해설",
+   "display": "20잔까지 탄다는 거",
+   "read": "스무 잔까지 탄다는 거",
+   "role": "고조"
+  },
+  {
+   "id": "L14",
+   "layer": "해설",
+   "display": "이제 캠핑 가서도 커피 짐은",
+   "read": "이제 캠핑 가서도 커피 짐은",
+   "role": "끝"
+  },
+  {
+   "id": "L15",
+   "layer": "해설",
+   "display": "튜브 하나면 끝이라는데",
+   "read": "튜브 하나면 끝이라는데",
+   "role": "끝",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": "끝이라는데",
+     "why": "끝 줄 마무리"
+    }
+   ]
+  }
+ ],
+ "src_note": "세로 원본 2편(V·G)",
+ "vary": {
+  "seed": 4276345848,
+  "sfx_pack": "pack14",
+  "insert": "그 유명한",
+  "big_fx": "zoom_punch",
+  "big_sfx": {
+   "pack": "pack18",
+   "kind": "opener"
+  },
+  "word_fx": "glow",
+  "enter": {
+   "L1": "typing",
+   "L2": "blurUp",
+   "L3": "rise",
+   "L4": "jelly",
+   "L5": "pop",
+   "L6": "fade",
+   "L7": "slam",
+   "L8": "overPop",
+   "L9": "drop",
+   "L10": "slide",
+   "L11": "overPopBig",
+   "L12": "glPop",
+   "L13": "popBounce",
+   "L14": "riseClip",
+   "L15": "shake"
+  },
+  "why": "회원지시 2026-11-08 — 편마다 랜덤"
+ }
+}

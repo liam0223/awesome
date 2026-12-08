@@ -1,0 +1,74 @@
+{
+ "slug": "click_note",
+ "name": "클릭노트",
+ "mode": "product",
+ "kind": "shorts",
+ "recent_n": 50,
+ "min_mult": 2.0,
+ "min_mult_note": "제품 채널은 조회가 고르게 1천 안팎이라 3배 넘는 편이 드묾(11-16 시험: 5채널 30편씩 → 3배 이상 13편, 그중 묶음형 8) → 50편 · 2배",
+ "coupang_top": 5,
+ "channels": [
+  {
+   "name": "클릭노트",
+   "url": "https://www.youtube.com/@click_note",
+   "kind": "shorts",
+   "note": "벤치 — 우리 채널"
+  },
+  {
+   "name": "리빙핸",
+   "url": "https://www.youtube.com/@리빙핸",
+   "kind": "shorts",
+   "checked": "2026-11-16 yt-dlp 목록으로 있는 채널 확인(쇼츠 30편 · 중앙 2,300 · 최고 1.9만)",
+   "note": "살림·다이소 꿀템 쇼츠 · 01_select/topic_1113 비교 채널"
+  },
+  {
+   "name": "꿀템살림777",
+   "url": "https://www.youtube.com/@꿀템살림-777",
+   "kind": "shorts",
+   "checked": "2026-11-16 yt-dlp 목록으로 있는 채널 확인(쇼츠 30편 · 중앙 1,200 · 최고 2,900)",
+   "note": "자취·살림 한 제품 쇼츠 · 01_select/topic_1113 비교 채널(무미홈은 BEST3 묶음형이 대부분이라 11-16 시험 뒤 뺌)"
+  },
+  {
+   "name": "어쩌다득템",
+   "url": "https://www.youtube.com/@goddeuktem",
+   "kind": "shorts",
+   "checked": "2026-11-16 yt-dlp 목록으로 있는 채널 확인(쇼츠 30편 · 중앙 1,100)",
+   "note": "매일 올리는 생활 꿀템 한 제품 쇼츠"
+  },
+  {
+   "name": "와우살림템",
+   "url": "https://www.youtube.com/@와우살림템-u9f",
+   "kind": "shorts",
+   "checked": "2026-11-16 yt-dlp 목록으로 있는 채널 확인(쇼츠 30편 · 중앙 1,150)",
+   "note": "주방·수납 살림템 쇼츠"
+  },
+  {
+   "name": "생생정보템",
+   "url": "https://www.youtube.com/@LIVE_INFO_ITEMS",
+   "kind": "shorts",
+   "note": "같은 회원의 다른 제품 채널"
+  }
+ ],
+ "platforms_note": "인스타그램·틱톡은 yt-dlp 목록 받기가 로그인 없이 안 됨(2026-11-16 시험 — tiktok:user·instagram:user 오류) → 유튜브 채널만. 내려받기 없이 목록만 쓰는 원칙 그대로",
+ "made_sources": [
+  "{DESK}/숏클/영상 자동화 등록 트랙/올린목록.json",
+  "{DESK}/숏클/영상 자동화 등록 트랙/소재목록.json",
+  "{DESK}/숏클/영상 자동화 등록 트랙2/올린목록.json",
+  "{DESK}/숏클/영상 자동화 등록 트랙2/소재목록.json",
+  "names:{DESK}/숏클/영상 자동화 등록 트랙/사진/*.jpg",
+  "names:{DESK}/숏클/영상 자동화 등록 트랙2/사진/*.jpg",
+  "names:{DESK}/숏클/생생정보템/**/*.mp4",
+  "names:{DESK}/숏클/클릭노트/**/*.mp4",
+  "names:{WORK}/ch_live_info_items/08_make/ep*",
+  "names:{WORK}/ch_click_note/08_make/ep*",
+  "{WORK}/ch_live_info_items/08_make/*/업로드글.txt",
+  "{WORK}/ch_click_note/08_make/*/업로드글.txt",
+  "{WORK}/presets/click_note/만든제품.md",
+  "names:{SHORTEM}/완성본/*.mp4",
+  "names:C:/awesome/copywork/ch_click_note/08_make/ep*",
+  "C:/awesome/copywork/ch_click_note/08_make/*/업로드글.txt",
+  "C:/awesome/copywork/presets/click_note/만든제품.md"
+ ],
+ "from": "회원 2026-11-18 '클릭노트도 체크해봐 · 둘다해' — 생생정보템과 같은 생활 꿀템 비교 채널로 시작(처음 판 — 회원이 더할 채널 있으면 channels 에 더함)",
+ "made_sources_fix_1118": "클릭노트 실제 작업 폴더는 C:/awesome/copywork — {WORK}/ch_click_note 는 11-13 옛 사본(1편)뿐이라 클릭노트 27편과의 겹침을 못 봤다 → 실제 폴더 더함"
+}

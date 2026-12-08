@@ -1,0 +1,52 @@
+{
+ "sha256": "f1e24062754f512e08be06e7f2e9234c5c86156adb60b26fab0c1bee114715bf",
+ "q": "91ef10d6b61b0950",
+ "model": "gemini-2.5-flash",
+ "who": "제미나이(소리·화면) — 회원 허락 2026-11-08",
+ "usage": {
+  "promptTokenCount": 7612,
+  "candidatesTokenCount": 255,
+  "totalTokenCount": 9500,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 827
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 6049
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 736
+   }
+  ],
+  "thoughtsTokenCount": 1633,
+  "serviceTier": "standard"
+ },
+ "result": {
+  "voice": {
+   "natural": "전반적으로 자연스럽고 명확하게 들립니다.",
+   "issues": []
+  },
+  "script_match": [],
+  "sfx": {
+   "overall": "효과음이 적절한 시점에 잘 사용되었으며, 개수나 크기가 과하지 않습니다.",
+   "issues": [
+    {
+     "t": 15.62,
+     "what": "큰 글자 등장 시 'dung' 효과음이 다소 무겁게 느껴질 수 있습니다. 조금 더 가벼운 효과음이 어울릴 수 있습니다."
+    }
+   ]
+  },
+  "mix": "나레이션 볼륨이 일정하고 배경 잡음 없이 깨끗합니다. 영상의 끝 처리도 깔끔합니다.",
+  "picture": [
+   {
+    "t": 0.0,
+    "what": "상단에 '클립노트' 로고와 '[광고]' 문구가 보입니다."
+   }
+  ],
+  "verdict": "올려도 됨",
+  "fix_first": []
+ }
+}

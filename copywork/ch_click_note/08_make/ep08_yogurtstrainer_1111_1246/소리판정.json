@@ -1,0 +1,66 @@
+{
+ "sha256": "6ca4d714befb8909a9d60f5453f7a83ed478281cf6df22168c546ad3cff4d7a9",
+ "q": "f9a603f78ca23c15",
+ "model": "gemini-2.5-flash",
+ "who": "제미나이(소리·화면) — 회원 허락 2026-11-08",
+ "usage": {
+  "promptTokenCount": 7025,
+  "candidatesTokenCount": 432,
+  "totalTokenCount": 9291,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 830
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5523
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 672
+   }
+  ],
+  "thoughtsTokenCount": 1834,
+  "serviceTier": "standard"
+ },
+ "result": {
+  "voice": {
+   "natural": "전반적으로 자연스럽고 명확하게 들립니다.",
+   "issues": []
+  },
+  "script_match": [],
+  "sfx": {
+   "overall": "텍스트 등장 시 팝 효과음이 다소 많고, 14.78초의 'dung' 효과음은 장면과 어울리지 않아 과하게 느껴집니다.",
+   "issues": [
+    {
+     "t": 4.96,
+     "what": "텍스트 등장 시 팝 효과음이 다소 평범합니다."
+    },
+    {
+     "t": 8.54,
+     "what": "텍스트 등장 시 팝 효과음이 다소 평범합니다."
+    },
+    {
+     "t": 13.64,
+     "what": "텍스트 등장 시 팝 효과음이 다소 평범합니다."
+    },
+    {
+     "t": 14.78,
+     "what": "맑은 물이 남는 장면에서 'dung' 효과음이 너무 웅장하고 장면과 어울리지 않습니다."
+    },
+    {
+     "t": 15.84,
+     "what": "텍스트 등장 시 'tick' 효과음이 다소 평범합니다."
+    }
+   ]
+  },
+  "mix": "나레이션 크기는 적절하며, 잡음이나 끊김 없이 깔끔하게 처리되었습니다.",
+  "picture": [],
+  "verdict": "고칠 곳 있음",
+  "fix_first": [
+   "텍스트 등장 시 사용된 팝 효과음들의 종류나 개수를 조절하여 단조로움을 피하는 것이 좋습니다.",
+   "14.78초에 사용된 'dung' 효과음을 장면의 분위기에 맞는 다른 소리로 변경하거나 제거하는 것이 좋습니다."
+  ]
+ }
+}

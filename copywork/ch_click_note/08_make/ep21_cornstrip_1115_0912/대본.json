@@ -1,0 +1,240 @@
+{
+ "slug": "click_note_ep21_cornstrip",
+ "brand": "클릭노트",
+ "pan": "클릭노트판",
+ "title_card": {
+  "lines": [
+   "칼 한 번 안 대고",
+   "옥수수 알이 줄줄?"
+  ],
+  "box": "옥수수 알이 돌리면 떨어진다고?"
+ },
+ "top_title": [
+  "옥수수 알이 돌리면 떨어진다고?"
+ ],
+ "forbidden_words": [
+  "Simple_tricks",
+  "ZamyaFinds",
+  "TechLuck",
+  "HIXOX",
+  "Edward Newgate",
+  "Foodie Empire",
+  "Vibhati",
+  "Gadget Buzz Hub",
+  "OXO",
+  "Chef'n",
+  "RSVP"
+ ],
+ "facts": {
+  "f1": "칼로 옥수수 알을 떼어 냄 — 재료 K(1q_s5plr8lk) 5.5~13.0 · 알이 판 위로 떨어짐",
+  "f2": "포크로 알을 하나씩 떼어 냄 — 재료 F(DpXhBddSrc8) 0~10",
+  "f3": "고리 모양 분리기 안쪽에 톱니 모양 금속 날 — 재료 H(1-hahWWhrHg) 4.0~7.3 · 쿠팡 7352461031 상품 사진(노란 고리 + 안쪽 톱니 날)",
+  "f4": "옥수수에 끼워 밀거나 돌리면 알이 떨어져 그릇에 모임 — H 9.0~12.2 · V(2vzclnJwfhg) 0~7.4 · C(Cra9jmShd5Y) 0~7 · N(njdYXOvrojQ) 0~12",
+  "f5": "알을 떼고 나면 심만 남음 — N 12.5~14.3 · Z(-CLZjAzxIt4) 3.0~3.9",
+  "f6": "떼어 낸 알을 지퍼백에 담아 냉동실에 넣음 — N 14.5~17.8 · 보관 기간·맛·위생은 말하지 않음",
+  "f7": "재질·금액·안전성(손 다침 여부)은 말하지 않음"
+ },
+ "viral_tags": [
+  "바이럴",
+  "해외바이럴"
+ ],
+ "lines": [
+  {
+   "id": "T",
+   "layer": "제목",
+   "display": "칼 한 번 안 대고 / 옥수수 알이 줄줄?",
+   "read": "칼 한 번 안 대고 옥수수 알이 줄줄?",
+   "role": "훅"
+  },
+  {
+   "id": "L1",
+   "layer": "해설",
+   "display": "옥수수 알 떼려고 칼 들면",
+   "read": "옥수수 알 떼려고 칼 들면",
+   "role": "다리"
+  },
+  {
+   "id": "L2",
+   "layer": "해설",
+   "display": "알은 여기저기 튀고",
+   "read": "알은 여기저기 튀고",
+   "role": "다리"
+  },
+  {
+   "id": "L3",
+   "layer": "해설",
+   "display": "포크로 하나씩 파자니",
+   "read": "포크로 하나씩 파자니",
+   "role": "다리"
+  },
+  {
+   "id": "L4",
+   "layer": "해설",
+   "display": "손목만 아프던 거",
+   "read": "손목만 아프던 거",
+   "role": "다리"
+  },
+  {
+   "id": "L5",
+   "layer": "해설",
+   "display": "이건 그 유명한 바로",
+   "read": "이건 그 유명한 바로",
+   "role": "공개"
+  },
+  {
+   "id": "L6",
+   "layer": "해설",
+   "display": "옥수수 알 분리기",
+   "read": "옥수수 알 분리기",
+   "role": "공개",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": "분리기",
+     "why": "제품 처음 드러남"
+    }
+   ]
+  },
+  {
+   "id": "L7",
+   "layer": "해설",
+   "display": "옥수수에 쏙 끼우고",
+   "read": "옥수수에 쏙 끼우고",
+   "role": "본문"
+  },
+  {
+   "id": "L8",
+   "layer": "해설",
+   "display": "쭉 밀기만 하면",
+   "read": "쭉 밀기만 하면",
+   "role": "본문",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": "쭉",
+     "why": "밀어 내림"
+    }
+   ]
+  },
+  {
+   "id": "L9",
+   "layer": "해설",
+   "display": "알이 줄줄 떨어진다는데",
+   "read": "알이 줄줄 떨어진다는데",
+   "role": "본문"
+  },
+  {
+   "id": "L10",
+   "layer": "해설",
+   "display": "안쪽 톱니 날이",
+   "read": "안쪽 톱니 날이",
+   "role": "본문"
+  },
+  {
+   "id": "L11",
+   "layer": "해설",
+   "display": "알만 쏙쏙 긁어내고",
+   "read": "알만 쏙쏙 긁어내고",
+   "role": "본문"
+  },
+  {
+   "id": "L12",
+   "layer": "해설",
+   "display": "게다가 그릇 위에서 돌리면",
+   "read": "게다가 그릇 위에서 돌리면",
+   "role": "본문"
+  },
+  {
+   "id": "L13",
+   "layer": "해설",
+   "display": "알이 그릇에 그대로 모이고",
+   "read": "알이 그릇에 그대로 모이고",
+   "role": "본문"
+  },
+  {
+   "id": "L14",
+   "layer": "큰글",
+   "display": "진짜 미친 포인트는",
+   "read": "진짜 미친 포인트는",
+   "role": "고조"
+  },
+  {
+   "id": "L15",
+   "layer": "해설",
+   "display": "심만 깔끔하게 남는다는 거",
+   "read": "심만 깔끔하게 남는다는 거",
+   "role": "고조"
+  },
+  {
+   "id": "L16",
+   "layer": "해설",
+   "display": "모은 알은 지퍼백에 담아",
+   "read": "모은 알은 지퍼백에 담아",
+   "role": "고조"
+  },
+  {
+   "id": "L17",
+   "layer": "해설",
+   "display": "냉동실에 넣어 두면",
+   "read": "냉동실에 넣어 두면",
+   "role": "고조"
+  },
+  {
+   "id": "L18",
+   "layer": "해설",
+   "display": "필요할 때 한 줌씩 꺼내 쓰고",
+   "read": "필요할 때 한 줌씩 꺼내 쓰고",
+   "role": "끝"
+  },
+  {
+   "id": "L19",
+   "layer": "해설",
+   "display": "이제 칼 들 일 없다는데",
+   "read": "이제 칼 들 일 없다는데",
+   "role": "끝",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": "없다는데",
+     "why": "끝 줄 마무리"
+    }
+   ]
+  }
+ ],
+ "src_note": "세로 1080×1920 원본 7편(N·H·V·C·Z·K·F) — N 워터마크는 delogo(_clean), C 아래 박힌 영어 자막·F 'New Trick' 글자·Z 주황 테두리는 zoom/cy 로 창 밖",
+ "title_why": "회원 2026-11-14 '썸네일 문구와 제목이 간결하고 짧고 궁금하게' · 2026-11-15 '26~32초·15~20줄'",
+ "vary": {
+  "seed": 121741148,
+  "sfx_pack": "pack13",
+  "insert": "그 유명한",
+  "big_fx": "zoom_punch",
+  "big_sfx": {
+   "pack": "pack20",
+   "kind": "opener"
+  },
+  "word_fx": "highlight",
+  "enter": {
+   "L1": "drop",
+   "L2": "typing",
+   "L3": "wide",
+   "L4": "glPop",
+   "L5": "pop",
+   "L6": "overPop",
+   "L7": "fade",
+   "L8": "drop",
+   "L9": "slam",
+   "L10": "shake",
+   "L11": "grow",
+   "L12": "blurUp",
+   "L13": "riseClip",
+   "L14": "overPopBig",
+   "L15": "popBounce",
+   "L16": "jelly",
+   "L17": "popBounce",
+   "L18": "slide",
+   "L19": "rise"
+  },
+  "why": "회원지시 2026-11-08 — 편마다 랜덤",
+  "enter_fix": "L8 trackIn → drop(enter_fx trackIn ValueError 우회 · ep11 과 같은 처리)"
+ }
+}
