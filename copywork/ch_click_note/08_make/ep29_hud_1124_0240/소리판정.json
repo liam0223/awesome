@@ -1,0 +1,42 @@
+{
+ "sha256": "0d1cf3e1a1dfa33d9a6f903947bbe5126b14992dc4d9b9d1a966e5f37354c507",
+ "q": "d7e49c2e634fd3a7",
+ "model": "gemini-2.5-flash",
+ "who": "제미나이(소리·화면) — 회원 허락 2026-11-08",
+ "usage": {
+  "promptTokenCount": 8794,
+  "candidatesTokenCount": 149,
+  "totalTokenCount": 11385,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 829
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7101
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 864
+   }
+  ],
+  "thoughtsTokenCount": 2442,
+  "serviceTier": "standard"
+ },
+ "result": {
+  "voice": {
+   "natural": "전반적으로 자연스럽고 명확하게 들립니다.",
+   "issues": []
+  },
+  "script_match": [],
+  "sfx": {
+   "overall": "효과음이 적절한 시점에 사용되었으며, 크기도 나레이션을 방해하지 않고 적당합니다.",
+   "issues": []
+  },
+  "mix": "나레이션 볼륨이 일정하고 잡음 없이 깨끗하게 들립니다. 끝 처리도 깔끔합니다.",
+  "picture": [],
+  "verdict": "올려도 됨",
+  "fix_first": []
+ }
+}

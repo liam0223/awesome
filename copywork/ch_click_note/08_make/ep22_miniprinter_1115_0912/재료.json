@@ -1,0 +1,304 @@
+{
+ "src_urls": {
+  "A825s1Py_Q": "https://www.youtube.com/shorts/-A825s1Py_Q",
+  "jA0w-K5y6HA": "https://www.youtube.com/shorts/jA0w-K5y6HA",
+  "3KRpuUzQ4t4": "https://www.youtube.com/shorts/3KRpuUzQ4t4",
+  "ukEizDH-vq0": "https://www.youtube.com/shorts/ukEizDH-vq0",
+  "ptsgsQnbjIE": "https://www.youtube.com/shorts/ptsgsQnbjIE",
+  "j-Xw1uxH3Ec": "https://www.youtube.com/shorts/j-Xw1uxH3Ec",
+  "2G-buvQTd_w": "https://www.youtube.com/shorts/2G-buvQTd_w",
+  "M5Y8npNf4ac": "https://www.youtube.com/shorts/M5Y8npNf4ac",
+  "Pgjo481GAFg": "https://www.youtube.com/shorts/Pgjo481GAFg",
+  "QaEQ3bTxwEQ": "https://www.youtube.com/shorts/QaEQ3bTxwEQ"
+ },
+ "_note": "세로 원본만(10편 1080×1920 · Phomemo 공식 채널 3곳) · 썸네일 J 7.6(J 4.6~10.6 본문에 안 씀) · 컷은 장면 경계 안쪽",
+ "lines": {
+  "T": [
+   {
+    "src": "_thumb.mp4",
+    "a": 0,
+    "b": 2,
+    "see": "썸네일 정지 컷 — J 7.6초(차 시트 위 민트 프린터 + A4)",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5,
+    "dur": 0.7
+   },
+   {
+    "src": "3KRpuUzQ4t4.mp4",
+    "a": 8.2,
+    "b": 11.2,
+    "see": "검은 프린터에서 A4가 나옴",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L1": [
+   {
+    "src": "2G-buvQTd_w.mp4",
+    "a": 9.0,
+    "b": 10.65,
+    "see": "계약서 한 장을 두 손으로 듦",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L2": [
+   {
+    "src": "A825s1Py_Q.mp4",
+    "a": 2.02,
+    "b": 2.44,
+    "see": "종이 묶음을 넘김",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5,
+    "dur": 0.42
+   },
+   {
+    "src": "A825s1Py_Q.mp4",
+    "a": 2.5,
+    "b": 4.55,
+    "see": "종이 한 장",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L3": [
+   {
+    "src": "2G-buvQTd_w.mp4",
+    "a": 0.0,
+    "b": 2.5,
+    "see": "한 손에 든 검은 프린터",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L4": [
+   {
+    "src": "3KRpuUzQ4t4.mp4",
+    "a": 0.0,
+    "b": 1.85,
+    "see": "프린터를 세워 들고 버튼",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L5": [
+   {
+    "src": "QaEQ3bTxwEQ.mp4",
+    "a": 1.4,
+    "b": 5.0,
+    "see": "야외에서 한 손에 쥔 프린터·버튼",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L6": [
+   {
+    "src": "3KRpuUzQ4t4.mp4",
+    "a": 3.0,
+    "b": 5.6,
+    "see": "덮개 열고 종이 넣음",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L7": [
+   {
+    "src": "3KRpuUzQ4t4.mp4",
+    "a": 5.9,
+    "b": 8.0,
+    "see": "폰으로 연결·출력 화면",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L8": [
+   {
+    "src": "ukEizDH-vq0.mp4",
+    "a": 3.95,
+    "b": 6.0,
+    "see": "폰 출력 미리보기",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L9": [
+   {
+    "src": "ukEizDH-vq0.mp4",
+    "a": 6.1,
+    "b": 7.65,
+    "see": "종이가 밀려 나옴",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   },
+   {
+    "src": "ukEizDH-vq0.mp4",
+    "a": 7.75,
+    "b": 9.4,
+    "see": "A4 문서를 들어 보임",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L10": [
+   {
+    "src": "M5Y8npNf4ac.mp4",
+    "a": 3.9,
+    "b": 5.95,
+    "see": "야외 탁자 덮개 열고 종이",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L11": [
+   {
+    "src": "2G-buvQTd_w.mp4",
+    "a": 2.6,
+    "b": 5.0,
+    "see": "덮개를 열어 안쪽 롤러",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L12": [
+   {
+    "src": "Pgjo481GAFg.mp4",
+    "a": 2.1,
+    "b": 3.4,
+    "see": "덮개 열린 투입구 — 0.7~2.0 은 몸통 상표 글자라 뺌",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   },
+   {
+    "src": "Pgjo481GAFg.mp4",
+    "a": 3.45,
+    "b": 5.05,
+    "see": "종이 묶음 넣기",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L13": [
+   {
+    "src": "A825s1Py_Q.mp4",
+    "a": 6.85,
+    "b": 8.5,
+    "see": "민트 프린터에서 레시피가 나옴",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L14": [
+   {
+    "src": "j-Xw1uxH3Ec.mp4",
+    "a": 0.0,
+    "b": 2.1,
+    "see": "프린터를 손에 들고 화물차 앞",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L15": [
+   {
+    "src": "ptsgsQnbjIE.mp4",
+    "a": 2.0,
+    "b": 4.6,
+    "see": "차 안 시트 위 출력",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   },
+   {
+    "src": "ptsgsQnbjIE.mp4",
+    "a": 6.3,
+    "b": 7.9,
+    "see": "차 안에서 계약서를 들어 보임",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L16": [
+   {
+    "src": "j-Xw1uxH3Ec.mp4",
+    "a": 6.8,
+    "b": 9.05,
+    "see": "창고 박스 위 출력",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L17": [
+   {
+    "src": "QaEQ3bTxwEQ.mp4",
+    "a": 8.6,
+    "b": 11.0,
+    "see": "야외 벤치 위 출력",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L18": [
+   {
+    "src": "A825s1Py_Q.mp4",
+    "a": 8.55,
+    "b": 9.35,
+    "see": "레시피 한 장",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5,
+    "dur": 0.75
+   },
+   {
+    "src": "A825s1Py_Q.mp4",
+    "a": 11.95,
+    "b": 13.6,
+    "see": "분홍 프린터에서 송장",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L19": [
+   {
+    "src": "A825s1Py_Q.mp4",
+    "a": 13.65,
+    "b": 14.25,
+    "see": "두 프린터와 뽑은 종이",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5,
+    "dur": 0.6
+   },
+   {
+    "src": "Pgjo481GAFg.mp4",
+    "a": 7.8,
+    "b": 9.1,
+    "see": "뽑은 도면과 프린터",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ]
+ }
+}

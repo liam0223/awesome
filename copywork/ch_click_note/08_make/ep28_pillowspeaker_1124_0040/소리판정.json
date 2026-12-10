@@ -1,0 +1,51 @@
+{
+ "sha256": "e639b696bbcb0b54cb193b4aadbf4e0e16e56678f506cdbaedb0087cd96e9b5d",
+ "q": "40687b1f2f2f2a34",
+ "model": "gemini-2.5-flash",
+ "who": "제미나이(소리·화면) — 회원 허락 2026-11-08",
+ "usage": {
+  "promptTokenCount": 9435,
+  "candidatesTokenCount": 257,
+  "totalTokenCount": 11938,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 880
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7627
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 928
+   }
+  ],
+  "thoughtsTokenCount": 2246,
+  "serviceTier": "standard"
+ },
+ "result": {
+  "voice": {
+   "natural": "자연스럽고 명확합니다.",
+   "issues": []
+  },
+  "script_match": [],
+  "sfx": {
+   "overall": "효과음 크기와 개수가 적절하며, 장면과 잘 어울립니다.",
+   "issues": []
+  },
+  "mix": "나레이션 크기가 일정하고, 잡음이나 끊김 없이 깔끔하게 처리되었습니다.",
+  "picture": [
+   {
+    "t": 0.0,
+    "what": "상단에 '클릭노트' 로고와 '[광고]' 문구가 표시되어 있습니다."
+   },
+   {
+    "t": 7.7,
+    "what": "베개 밑 수면 스피커를 소개하는 부분에서 갑자기 오버이어 헤드폰이 등장하는데, 이어폰과 폰 스피커의 대안으로 제시되는 맥락에서 다소 불필요하거나 혼란을 줄 수 있습니다."
+   }
+  ],
+  "verdict": "올려도 됨",
+  "fix_first": []
+ }
+}

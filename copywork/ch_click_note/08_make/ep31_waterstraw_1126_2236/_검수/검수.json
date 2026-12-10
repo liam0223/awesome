@@ -1,0 +1,35 @@
+{
+ "mp4": "ch_click_note\\08_make\\ep31_waterstraw_1126_2236\\final.mp4",
+ "길이": 27.55,
+ "LUFS": -14.1,
+ "최고피크dBTP": -1.4,
+ "소리재기": "귀 가중(K 근사: 60Hz 고역통과+1.7kHz 선반 +4dB) 0.25초 창 중앙값",
+ "목소리구간_dB": -16.5,
+ "빈구간_dB": -86.4,
+ "목소리_대_배경음_dB": 69.9,
+ "마지막_말끝_초": 27.11,
+ "말끝_뒤_여유_초": 0.43,
+ "자막_말_어긋난_줄": [],
+ "목소리구간_무음창": 3,
+ "전체가_흐린_프레임": [],
+ "한칸만_흐린_프레임": [],
+ "2초이상_멈춘_곳": [],
+ "가장자리_검은띠": [],
+ "시트": [
+  "sheet_00.jpg",
+  "sheet_01.jpg",
+  "sheet_02.jpg",
+  "sheet_03.jpg",
+  "sheet_04.jpg"
+ ],
+ "확대시트": [
+  "zoomsheet_00.jpg",
+  "zoomsheet_01.jpg",
+  "zoomsheet_02.jpg",
+  "zoomsheet_03.jpg",
+  "zoomsheet_04.jpg",
+  "zoomsheet_05.jpg",
+  "zoomsheet_06.jpg"
+ ],
+ "렌더_bgm_gain_db": null
+}

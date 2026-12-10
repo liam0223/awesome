@@ -1,0 +1,47 @@
+{
+ "sha256": "547c11d5d5ba6992029440774a38cc295c7d62b911714f81b8a54e405e41cfd4",
+ "q": "f0d0e859d9ea73f4",
+ "model": "gemini-2.5-flash",
+ "who": "제미나이(소리·화면) — 회원 허락 2026-11-08",
+ "usage": {
+  "promptTokenCount": 9463,
+  "candidatesTokenCount": 188,
+  "totalTokenCount": 10879,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 908
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7627
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 928
+   }
+  ],
+  "thoughtsTokenCount": 1228,
+  "serviceTier": "standard"
+ },
+ "result": {
+  "voice": {
+   "natural": "전반적으로 자연스럽고 명확하게 들립니다.",
+   "issues": []
+  },
+  "script_match": [],
+  "sfx": {
+   "overall": "효과음이 적절한 시점에 배치되어 영상의 흐름을 잘 보완하며, 크기도 적당합니다.",
+   "issues": []
+  },
+  "mix": "나레이션 볼륨이 일정하고 배경음악 없이 깔끔하게 들립니다.",
+  "picture": [
+   {
+    "t": 0.0,
+    "what": "상단에 '클린노트'와 '[광고]' 문구가 보입니다."
+   }
+  ],
+  "verdict": "올려도 됨",
+  "fix_first": []
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "sha256": "cf4d329438d7a8df6d7d0fb308f0b9190eceb53f40670d85d7c91fcd86d2bc80",
+ "q": "bb217e3d7efc4e7e",
+ "model": "gemini-2.5-flash",
+ "who": "제미나이(소리·화면) — 회원 허락 2026-11-08",
+ "usage": {
+  "promptTokenCount": 7314,
+  "candidatesTokenCount": 303,
+  "totalTokenCount": 10135,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 824
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5786
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 704
+   }
+  ],
+  "thoughtsTokenCount": 2518,
+  "serviceTier": "standard"
+ },
+ "result": {
+  "voice": {
+   "natural": "전반적으로 자연스럽고 명확하게 들립니다.",
+   "issues": []
+  },
+  "script_match": [],
+  "sfx": {
+   "overall": "효과음의 개수는 적절하나, 일부 효과음의 크기가 나레이션을 가리거나 장면과 어색하게 느껴집니다.",
+   "issues": [
+    {
+     "t": 12.66,
+     "what": "효과음 'dung'이 너무 크고, 발을 넣는 동작과 어울리지 않아 어색하게 들립니다."
+    }
+   ]
+  },
+  "mix": "나레이션 볼륨은 일정하고 명확하며, 잡음이나 끊김은 없습니다. 다만 일부 효과음이 나레이션보다 크게 들려 조절이 필요합니다.",
+  "picture": [],
+  "verdict": "고칠 곳 있음",
+  "fix_first": [
+   "12.66초의 'dung' 효과음 볼륨을 줄이고, 발을 넣는 동작에 더 어울리는 부드러운 효과음으로 변경하는 것을 고려해 주세요.",
+   "전반적인 효과음 볼륨을 나레이션과 조화롭게 조절하여 나레이션이 묻히지 않도록 해주세요."
+  ]
+ }
+}

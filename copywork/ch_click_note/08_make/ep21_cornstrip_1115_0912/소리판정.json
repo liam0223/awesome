@@ -1,0 +1,47 @@
+{
+ "sha256": "3bbbb12d6d41574db8e7425d80500a449916f5bbdab09dbfb7053a8cbdb93dce",
+ "q": "eed29ec4a0e60f18",
+ "model": "gemini-2.5-flash",
+ "who": "제미나이(소리·화면) — 회원 허락 2026-11-08",
+ "usage": {
+  "promptTokenCount": 8859,
+  "candidatesTokenCount": 199,
+  "totalTokenCount": 10999,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 894
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7101
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 864
+   }
+  ],
+  "thoughtsTokenCount": 1941,
+  "serviceTier": "standard"
+ },
+ "result": {
+  "voice": {
+   "natural": "전반적으로 자연스럽고 명확하게 발음됩니다.",
+   "issues": []
+  },
+  "script_match": [],
+  "sfx": {
+   "overall": "효과음이 적절한 시점에 사용되었으며, 크기도 적당하여 나레이션을 방해하지 않습니다.",
+   "issues": []
+  },
+  "mix": "나레이션 볼륨이 일정하고 깨끗하며, 잡음이나 끊김 없이 잘 처리되었습니다.",
+  "picture": [
+   {
+    "t": 0.0,
+    "what": "화면 상단에 '클립노트' 로고와 '[광고]' 문구가 지속적으로 노출됩니다."
+   }
+  ],
+  "verdict": "올려도 됨",
+  "fix_first": []
+ }
+}

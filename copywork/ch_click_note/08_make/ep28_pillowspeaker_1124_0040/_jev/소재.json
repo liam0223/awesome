@@ -1,0 +1,32 @@
+{
+ "mode": "pick",
+ "criterion": "처음 보면 '이게 돼?' 싶은 신기템, 쿠팡 판매, 바이럴 조회 큼, 세로 원본 3편 이상, 안 만든 제품·쓰임",
+ "context": "",
+ "via": "jev",
+ "model": "jev-1.14.0",
+ "pick": "pillowspeaker",
+ "description": "골전도(베개) 수면 스피커 — 베개 밑에 넣으면 베고 있는 사람만 들림. 바이럴 이븐쇼핑 쇼츠 47,392회(yt-dlp 실측) · 쿠팡 검색 10건(19,800원 원반형 있음) · 세로 1080 원본 4편 확보(원반형) · 만든제품 27편과 같은 제품·쓰임 없음(분야 수면·전자)",
+ "pick_p": 0.99,
+ "confidence": 0.98,
+ "probabilities": {
+  "pillowspeaker": 0.99,
+  "miniwoofer": 0.01
+ },
+ "candidates": {
+  "pillowspeaker": {
+   "description": "골전도(베개) 수면 스피커 — 베개 밑에 넣으면 베고 있는 사람만 들림. 바이럴 이븐쇼핑 쇼츠 47,392회(yt-dlp 실측) · 쿠팡 검색 10건(19,800원 원반형 있음) · 세로 1080 원본 4편 확보(원반형) · 만든제품 27편과 같은 제품·쓰임 없음(분야 수면·전자)"
+  },
+  "miniwoofer": {
+   "description": "미니 골전도 우퍼 스피커(책상에 놓으면 울림) — 해시태그 쇼츠 920만회 · 쿠팡 검색 미확인 · 세로 원본 수 미확인 · 층간소음 보복 이미지라 채널 결과 다를 수 있음"
+  }
+ },
+ "claude": "pillowspeaker",
+ "agree": true,
+ "note": "Claude 판단과 같음 (pillowspeaker) — 그대로 진행",
+ "usage": {
+  "input_tokens": 816,
+  "output_tokens": 39
+ },
+ "at": "2026-11-23T23:50:28",
+ "channel": "클릭노트"
+}

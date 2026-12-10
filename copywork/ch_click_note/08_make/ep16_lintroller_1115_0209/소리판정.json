@@ -1,0 +1,54 @@
+{
+ "sha256": "5184ed7edc02623d0246b80cc95baa25c1b86a1b8f1b552aab760cccbc93c09a",
+ "q": "330d6fc3307dd263",
+ "model": "gemini-2.5-flash",
+ "who": "제미나이(소리·화면) — 회원 허락 2026-11-08",
+ "usage": {
+  "promptTokenCount": 6684,
+  "candidatesTokenCount": 262,
+  "totalTokenCount": 8588,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 784
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5260
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 640
+   }
+  ],
+  "thoughtsTokenCount": 1642,
+  "serviceTier": "standard"
+ },
+ "result": {
+  "voice": {
+   "natural": "전반적으로 자연스럽고 명확하게 들립니다.",
+   "issues": []
+  },
+  "script_match": [],
+  "sfx": {
+   "overall": "효과음의 크기와 개수는 적절합니다.",
+   "issues": [
+    {
+     "t": 11.95,
+     "what": "소파 부스러기가 붙는 장면에 'dung' 효과음이 너무 강하게 느껴져 장면과 어울리지 않습니다."
+    }
+   ]
+  },
+  "mix": "나레이션 크기는 일정하고 잡음이나 끊김 없이 깔끔하게 처리되었습니다.",
+  "picture": [
+   {
+    "t": 0.0,
+    "what": "상단에 '클립노트'와 '[광고]' 문구가 표시되어 있습니다."
+   }
+  ],
+  "verdict": "고칠 곳 있음",
+  "fix_first": [
+   "11.95초에 나오는 효과음을 장면과 더 잘 어울리는 부드러운 소리로 변경하는 것이 좋습니다."
+  ]
+ }
+}

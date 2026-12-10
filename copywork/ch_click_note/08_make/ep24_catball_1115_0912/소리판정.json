@@ -1,0 +1,73 @@
+{
+ "sha256": "48344f4626d3dc963e7e2b0b22e9f6856430d8ae88f8ca347bdfcadc70749cea",
+ "q": "693c28aaa9ed206c",
+ "model": "gemini-2.5-flash",
+ "who": "제미나이(소리·화면) — 회원 허락 2026-11-08",
+ "usage": {
+  "promptTokenCount": 10355,
+  "candidatesTokenCount": 312,
+  "totalTokenCount": 12907,
+  "cachedContentTokenCount": 9012,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 915
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 8416
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 1024
+   }
+  ],
+  "cacheTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 796
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7325
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 891
+   }
+  ],
+  "thoughtsTokenCount": 2240,
+  "serviceTier": "standard"
+ },
+ "result": {
+  "voice": {
+   "natural": "자연스럽고 또렷하게 잘 들립니다.",
+   "issues": []
+  },
+  "script_match": [],
+  "sfx": {
+   "overall": "효과음의 개수는 적절하나, 일부 효과음의 크기가 과합니다.",
+   "issues": [
+    {
+     "t": 5.5,
+     "what": "등장 효과음이 너무 크고 장면과 어울리지 않아 나레를 가립니다."
+    },
+    {
+     "t": 25.57,
+     "what": "등장 효과음이 너무 크고 갑작스러워 나레를 가립니다."
+    }
+   ]
+  },
+  "mix": "나레와 배경음의 밸런스가 좋고, 잡음이나 끊김 없이 깔끔합니다.",
+  "picture": [
+   {
+    "t": 0.0,
+    "what": "상단에 '클릭노트' 로고와 '[광고]' 문구가 있습니다."
+   }
+  ],
+  "verdict": "고칠 곳 있음",
+  "fix_first": [
+   "5.50초와 25.57초의 효과음 볼륨을 줄이거나 더 부드러운 효과음으로 변경해야 합니다."
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "sha256": "f7f008a739b500829e469b7c53153a61b0be54350457f4446080960e42ec8917",
+ "q": "89085ef673964a23",
+ "model": "gemini-2.5-flash",
+ "who": "제미나이(소리·화면) — 회원 허락 2026-11-08",
+ "usage": {
+  "promptTokenCount": 9154,
+  "candidatesTokenCount": 217,
+  "totalTokenCount": 11185,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 894
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7364
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 896
+   }
+  ],
+  "thoughtsTokenCount": 1814,
+  "serviceTier": "standard"
+ },
+ "result": {
+  "voice": {
+   "natural": "전반적으로 자연스럽고 명확한 발음과 적절한 속도로 전달됩니다.",
+   "issues": []
+  },
+  "script_match": [],
+  "sfx": {
+   "overall": "효과음이 적절한 시점에 사용되었고, 크기도 적당하여 나레이션을 방해하지 않습니다.",
+   "issues": []
+  },
+  "mix": "나레이션 볼륨이 일정하고 잡음 없이 깨끗하게 들리며, 끝 처리도 깔끔합니다.",
+  "picture": [
+   {
+    "t": 0.0,
+    "what": "영상 시작 부분에 '클릭노트' 로고와 '[광고]' 문구가 표시됩니다. 이는 광고 영상의 특성상 자연스러운 부분입니다."
+   }
+  ],
+  "verdict": "올려도 됨",
+  "fix_first": []
+ }
+}

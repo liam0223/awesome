@@ -1,0 +1,36 @@
+{
+ "mode": "pick",
+ "criterion": "처음 보면 '이게 돼?' 싶은 신기템, 쿠팡 판매, 바이럴 조회 큼, 세로 원본 3편 이상, 안 만든 제품·쓰임",
+ "context": "",
+ "via": "jev",
+ "model": "jev-1.14.0",
+ "pick": "ultrasonic_cleaner",
+ "description": "초음파 안경 세척기 — 흰 타원 통에 물 붓고 안경·반지를 넣고 버튼만 누르면 숨은 때가 갈색으로 빠져나옴. 바이럴: 같은 종류 유튜브 쇼츠 357만·105만·63.5만·28.9만회(yt-dlp 실측 2026-11-27) · 쿠팡 '초음파 안경 세척기' 결과 있음(9801832415 17,000원 등) · 같은 모양 세로 1080×1920 원본 4편 · 만든제품 33편에 세척기 없음",
+ "pick_p": 1.0,
+ "confidence": 1.0,
+ "probabilities": {
+  "ultrasonic_cleaner": 1.0,
+  "fruit_cleaner": 0.0,
+  "jewelry_box_cleaner": 0.0
+ },
+ "candidates": {
+  "ultrasonic_cleaner": {
+   "description": "초음파 안경 세척기 — 흰 타원 통에 물 붓고 안경·반지를 넣고 버튼만 누르면 숨은 때가 갈색으로 빠져나옴. 바이럴: 같은 종류 유튜브 쇼츠 357만·105만·63.5만·28.9만회(yt-dlp 실측 2026-11-27) · 쿠팡 '초음파 안경 세척기' 결과 있음(9801832415 17,000원 등) · 같은 모양 세로 1080×1920 원본 4편 · 만든제품 33편에 세척기 없음"
+  },
+  "fruit_cleaner": {
+   "description": "초음파 과일 세척기 — 세로 원본 있음(1만), '이게 돼?' 보통, 쿠팡 결과 확인 안 함"
+  },
+  "jewelry_box_cleaner": {
+   "description": "주얼리 전용 대형 초음파 세척기(파란 물) — 해외 조회 크지만 국내 가정용과 모양 다르고 쿠팡 가격대 높음"
+  }
+ },
+ "claude": "ultrasonic_cleaner",
+ "agree": true,
+ "note": "Claude 판단과 같음 (ultrasonic_cleaner) — 그대로 진행",
+ "usage": {
+  "input_tokens": 967,
+  "output_tokens": 59
+ },
+ "at": "2026-11-26T23:18:53",
+ "channel": "클릭노트"
+}

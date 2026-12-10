@@ -1,0 +1,16 @@
+{
+ "stage": "plan",
+ "n": 22,
+ "median": 1.132,
+ "p90": 1.83,
+ "total": 27.55,
+ "target": {
+  "length": [
+   26.0,
+   32.0
+  ],
+  "median": 1.18,
+  "p90": null
+ },
+ "bad": []
+}

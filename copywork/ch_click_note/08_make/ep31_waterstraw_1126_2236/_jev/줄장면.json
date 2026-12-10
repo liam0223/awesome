@@ -1,0 +1,204 @@
+{
+ "mode": "yesno",
+ "via": "jev",
+ "model": "jev-1.14.0",
+ "results": [
+  {
+   "id": "T",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 흙탕물을 바로 마신다고? / 화면: 썸네일 정지 컷 — F 7.6초(흙탕물 페트병에 꽂힌 파란 정수 빨대를 입에 물고 마심) / 유리컵 가득 흙탕물(위쪽만)",
+   "p_yes": 0.87,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "L1",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 캠핑 가서 마실 물이 똑 떨어지면 / 화면: 숲속 계곡 물길",
+   "p_yes": 0.87,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "L2",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 눈앞에 계곡물은 있어도 / 화면: 계곡물 위에 단풍잎이 떠 흐름",
+   "p_yes": 0.83,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "L3",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 그냥 마시기엔 영 찜찜한데 / 화면: 진흙 계곡물에 페트병을 담가 흙탕물을 퍼 담음",
+   "p_yes": 0.88,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "L4",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 이건 그 유명한 바로 / 화면: 두 손으로 파란 원통 빨대를 돌려 맞춤",
+   "p_yes": 0.75,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "L5",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 휴대용 정수 빨대 / 화면: 손에 든 파란 원통 정수 빨대 전체(상표 흐림)",
+   "p_yes": 0.93,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "L6",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 흙탕물 병에 그대로 쭉 꽂고 / 화면: 흙탕물 페트병 입구에 파란 빨대를 꽂음",
+   "p_yes": 0.94,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "L7",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 쭉 빨아 마시기만 하면 끝 / 화면: 흙탕물 병에 꽂은 빨대를 입에 물고 마심",
+   "p_yes": 0.92,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "L8",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 게다가 흙을 잔뜩 푼 물이라도 / 화면: 유리컵 물에 흙을 쏟아 흙탕물로(위쪽만)",
+   "p_yes": 0.86,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "L9",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 빨대 속을 한 번 거치고 나면 / 화면: 손으로 빨대를 물주머니에 끼워 쥠",
+   "p_yes": 0.62,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "L10",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 맑은 물만 쪼르륵 나온다고 / 화면: 빨대 끝에서 맑은 물이 컵으로 쪼르륵",
+   "p_yes": 0.87,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "L11",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 진짜 미친 포인트는 / 화면: 계곡가에 무릎 꿇고 파란 빨대를 든 사람",
+   "p_yes": 0.87,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "L12",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 계곡에 엎드려 바로 마신다는 거 / 화면: 계곡 물가에 엎드려 빨대를 물에 꽂고 바로 마심 / 엎드려 계속 마심",
+   "p_yes": 0.91,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "L13",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 컵 하나 없이도 바로 되고 / 화면: 컵 없이 엎드려 빨대로 마심",
+   "p_yes": 0.92,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "L14",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 계곡물만 있으면 / 화면: 숲속을 걸어가는 다리",
+   "p_yes": 0.67,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "L14b",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 어디서든 되니까 / 화면: 숲속 계곡 물길",
+   "p_yes": 0.79,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "L15",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 무거운 물통 여러 개 / 화면: 물 주머니 들고 숲길 걷는 사람(멀리·글자 안 보임)",
+   "p_yes": 0.61,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "L15b",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 챙겨 가는 대신 / 화면: 숲속 나무 아래 쪼그려 앉은 사람과 물통",
+   "p_yes": 0.62,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  },
+  {
+   "id": "L16",
+   "question": "이 줄 자막과 화면 장면이 같은 것을 가리키나(오해 없이 어울리나)?",
+   "context": "자막: 가방에 이거 하나면 끝이라는데 / 화면: 배낭에서 접은 정수 주머니 꺼냄",
+   "p_yes": 0.85,
+   "jev": "yes",
+   "claude": "yes",
+   "agree": true,
+   "note": "Claude 판단과 같음 (yes) — 그대로 진행"
+  }
+ ],
+ "disagree": [],
+ "usage": {
+  "input_tokens": 1733,
+  "output_tokens": 356
+ },
+ "at": "2026-11-26T22:03:11",
+ "channel": "클릭노트"
+}

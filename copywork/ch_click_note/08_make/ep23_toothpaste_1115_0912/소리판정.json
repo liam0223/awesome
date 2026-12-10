@@ -1,0 +1,49 @@
+{
+ "sha256": "b6f9c77b5d8f4efd6cbad7d879732ab10619d44c040c2f3d3da2b876b6ab4b3a",
+ "q": "e95b84f2a4aa68d8",
+ "model": "gemini-2.5-flash",
+ "who": "제미나이(소리·화면) — 회원 허락 2026-11-08",
+ "usage": {
+  "promptTokenCount": 9494,
+  "candidatesTokenCount": 255,
+  "totalTokenCount": 11751,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 939
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7627
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 928
+   }
+  ],
+  "thoughtsTokenCount": 2002,
+  "serviceTier": "standard"
+ },
+ "result": {
+  "voice": {
+   "natural": "자연스럽고 명확하며 적절한 속도로 전달됩니다.",
+   "issues": []
+  },
+  "script_match": [],
+  "sfx": {
+   "overall": "대부분의 효과음은 적절하게 사용되었으나, 일부 효과음이 장면과 어울리지 않습니다.",
+   "issues": [
+    {
+     "t": 13.84,
+     "what": "본체를 벽에 거는 장면에 'dung' 효과음이 너무 무겁고 'slam'처럼 들려 어색합니다. 더 가볍고 부드러운 효과음이 적절합니다."
+    }
+   ]
+  },
+  "mix": "나레이션 볼륨이 적절하고 배경 잡음 없이 깨끗합니다. 끝 처리도 자연스럽습니다.",
+  "picture": [],
+  "verdict": "고칠 곳 있음",
+  "fix_first": [
+   "13.84초의 'dung' 효과음을 장면과 어울리는 더 가볍고 부드러운 효과음으로 변경"
+  ]
+ }
+}

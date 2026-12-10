@@ -1,0 +1,59 @@
+{
+ "sha256": "a9198ace10b6e674625777efe1794e9bf097c11ba8aad7fc6d9b3a1e18d03085",
+ "q": "74d24b69174fdc3c",
+ "model": "gemini-2.5-flash",
+ "who": "제미나이(소리·화면) — 회원 허락 2026-11-08",
+ "usage": {
+  "promptTokenCount": 9427,
+  "candidatesTokenCount": 308,
+  "totalTokenCount": 11478,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 872
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7627
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 928
+   }
+  ],
+  "thoughtsTokenCount": 1743,
+  "serviceTier": "standard"
+ },
+ "result": {
+  "voice": {
+   "natural": "전반적으로 자연스럽고 명확하게 들립니다.",
+   "issues": []
+  },
+  "script_match": [],
+  "sfx": {
+   "overall": "효과음 크기와 개수가 적절하며, 장면에 잘 어울립니다.",
+   "issues": []
+  },
+  "mix": "나레이션 크기가 일정하고 잡음 없이 깨끗하며, 끝 처리도 자연스럽습니다.",
+  "picture": [
+   {
+    "t": 0.0,
+    "what": "영상 초반에 '클릭노트'와 '[광고]' 문구가 명확하게 보입니다."
+   },
+   {
+    "t": 0.01,
+    "what": "해골 소품이 여러 장면에 등장하지만, 영상의 흐름을 방해하지 않는 연출입니다."
+   },
+   {
+    "t": 0.1,
+    "what": "휴대폰 화면에 앱 아이콘들이 선명하게 보입니다."
+   },
+   {
+    "t": 0.26,
+    "what": "'Invoice' 문서가 선명하게 출력되는 모습이 보입니다."
+   }
+  ],
+  "verdict": "올려도 됨",
+  "fix_first": []
+ }
+}

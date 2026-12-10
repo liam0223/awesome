@@ -1,0 +1,26 @@
+{
+ "mode": "thumb",
+ "item": "스캔 번역펜",
+ "via": "jev",
+ "model": "jev-1.14.0",
+ "second": 0.5,
+ "description": "A 0.5초 — 하늘색 줄무늬 검정 번역펜을 손에 비스듬히 크게 듦, 긴 화면 보임, 박힌 글 없음, 배경 깨끗",
+ "pick_p": 0.86,
+ "confidence": 0.82,
+ "probabilities": {
+  "0.5": 0.86,
+  "18.5": 0.13,
+  "30.5": 0.0,
+  "51.0": 0.01,
+  "3.5": 0.0
+ },
+ "usage": {
+  "input_tokens": 847,
+  "output_tokens": 58
+ },
+ "claude": "0.5",
+ "agree": true,
+ "note": "Claude 판단과 같음 (0.5초)",
+ "at": "2026-11-26T22:56:27",
+ "channel": "클릭노트"
+}

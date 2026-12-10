@@ -1,0 +1,58 @@
+{
+ "sha256": "a03fa2cef2b228fef3f93e78f60cada0f5027d89cfa5bc4490065719c9867fa8",
+ "q": "07c8c3fb9d938fda",
+ "model": "gemini-2.5-flash",
+ "who": "제미나이(소리·화면) — 회원 허락 2026-11-08",
+ "usage": {
+  "promptTokenCount": 8880,
+  "candidatesTokenCount": 334,
+  "totalTokenCount": 11862,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 915
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7101
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 864
+   }
+  ],
+  "thoughtsTokenCount": 2648,
+  "serviceTier": "standard"
+ },
+ "result": {
+  "voice": {
+   "natural": "자연스럽고 명확함",
+   "issues": []
+  },
+  "script_match": [],
+  "sfx": {
+   "overall": "효과음 개수는 적절하나, 일부 효과음의 크기가 과하거나 너무 작음.",
+   "issues": [
+    {
+     "t": 6.15,
+     "what": "pop 효과음이 너무 날카롭고 크게 들려 나레를 살짝 가림"
+    },
+    {
+     "t": 13.96,
+     "what": "tick 효과음이 너무 작아 거의 들리지 않음"
+    },
+    {
+     "t": 17.65,
+     "what": "pop 효과음이 너무 날카롭고 크게 들려 나레를 살짝 가림"
+    }
+   ]
+  },
+  "mix": "나레 크기는 적절하며, 배경음악 없이 나레와 효과음만으로 구성되어 명확하게 들림.",
+  "picture": [],
+  "verdict": "고칠 곳 있음",
+  "fix_first": [
+   "6.15초와 17.65초의 pop 효과음 볼륨을 줄여 나레와 조화롭게 조절",
+   "13.96초의 tick 효과음 볼륨을 키우거나 다른 적절한 효과음으로 변경"
+  ]
+ }
+}

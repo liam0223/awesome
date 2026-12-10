@@ -1,0 +1,61 @@
+{
+ "steps": [
+  {
+   "name": "나레 배속",
+   "sec": 0.12
+  },
+  {
+   "name": "프레임 합성",
+   "sec": 81.82
+  },
+  {
+   "name": "음량 맞추기",
+   "sec": 0.07
+  },
+  {
+   "name": "효과음 10발 섞기",
+   "sec": 0.1
+  },
+  {
+   "name": "음량 맞추기 2차",
+   "sec": 0.09
+  },
+  {
+   "name": "합치기",
+   "sec": 0.86
+  }
+ ],
+ "paid": {
+  "tts_chars": 0,
+  "tts_note": "tts.py 에서 따로 1회(캐시)"
+ },
+ "not_done": [
+  "소리를 귀로 들어 보지 않음(클로드는 들을 수 없음 — 회원 판정 때 들어 달라고 할 것)"
+ ],
+ "narr_end_extra": 0.16,
+ "pause_cuts": 8,
+ "tempo_wanted": 1.199,
+ "bench_gate": {
+  "stage": "plan",
+  "n": 21,
+  "median": 1.251,
+  "p90": 1.776,
+  "total": 27.55,
+  "target": {
+   "length": [
+    26.0,
+    32.0
+   ],
+   "median": 1.18,
+   "p90": null
+  },
+  "bad": []
+ },
+ "pan": "_pan_ep31.json",
+ "pan_version": 9,
+ "total": 27.546,
+ "tempo": 1.199,
+ "lufs": -14.1,
+ "tp": -1.4,
+ "md5": "3936114d78d9f0b7a0a242c43d189406"
+}

@@ -1,0 +1,226 @@
+{
+ "src_urls": {
+  "flVaQQ5JLTA": "https://www.youtube.com/watch?v=flVaQQ5JLTA",
+  "-JojB6RIrGc": "https://www.youtube.com/watch?v=-JojB6RIrGc",
+  "E4GrSKTO5bk": "https://www.youtube.com/watch?v=E4GrSKTO5bk",
+  "5VqJaXRDzfE": "https://www.youtube.com/watch?v=5VqJaXRDzfE"
+ },
+ "lines": {
+  "T": [
+   {
+    "src": "flVaQQ5JLTA.mp4",
+    "a": 36.0,
+    "b": 38.6,
+    "see": "담요 덮인 펠트 발난로 상자",
+    "cx": 0.55,
+    "zoom": 1.0,
+    "cy": 0.5
+   },
+   {
+    "src": "E4GrSKTO5bk.mp4",
+    "a": 106.0,
+    "b": 108.8,
+    "see": "책상 밑 발난로 안에 넣은 발",
+    "cx": 0.55,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L1": [
+   {
+    "src": "5VqJaXRDzfE.mp4",
+    "a": 112.0,
+    "b": 115.0,
+    "see": "책상 의자에 앉은 다리",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L2": [
+   {
+    "src": "-JojB6RIrGc.mp4",
+    "a": 0.0,
+    "b": 2.6,
+    "see": "맨발 두 개 가까이",
+    "cx": 0.5,
+    "zoom": 1.3,
+    "cy": 0.0
+   }
+  ],
+  "L3": [
+   {
+    "src": "-JojB6RIrGc.mp4",
+    "a": 63.0,
+    "b": 66.5,
+    "see": "판 사이 맨발",
+    "cx": 0.5,
+    "zoom": 1.3,
+    "cy": 0.0
+   }
+  ],
+  "L4": [
+   {
+    "src": "flVaQQ5JLTA.mp4",
+    "a": 14.0,
+    "b": 17.4,
+    "see": "펼친 펠트 판 가까이",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L5": [
+   {
+    "src": "flVaQQ5JLTA.mp4",
+    "a": 102.0,
+    "b": 105.0,
+    "see": "펠트 발난로 상자 안 강아지",
+    "cx": 0.45,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L5b": [
+   {
+    "src": "E4GrSKTO5bk.mp4",
+    "a": 2.0,
+    "b": 5.6,
+    "see": "접혀 있는 판을 든 손",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L6": [
+   {
+    "src": "-JojB6RIrGc.mp4",
+    "a": 18.0,
+    "b": 21.8,
+    "see": "판을 펼쳐 세우는 손",
+    "cx": 0.45,
+    "zoom": 1.25,
+    "cy": 0.0
+   }
+  ],
+  "L7": [
+   {
+    "src": "E4GrSKTO5bk.mp4",
+    "a": 52.0,
+    "b": 56.0,
+    "see": "책상 밑에 세운 판",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L8": [
+   {
+    "src": "flVaQQ5JLTA.mp4",
+    "a": 66.0,
+    "b": 70.0,
+    "see": "조절기 버튼 누르는 손가락",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L9": [
+   {
+    "src": "5VqJaXRDzfE.mp4",
+    "a": 76.0,
+    "b": 80.0,
+    "see": "책상 밑 판 안에 넣은 다리",
+    "cx": 0.45,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L10": [
+   {
+    "src": "flVaQQ5JLTA.mp4",
+    "a": 21.0,
+    "b": 24.6,
+    "see": "판 위로 담요를 덮는 손",
+    "cx": 0.45,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L10b": [
+   {
+    "src": "flVaQQ5JLTA.mp4",
+    "a": 27.0,
+    "b": 30.0,
+    "see": "담요를 펼쳐 덮음",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L11": [
+   {
+    "src": "flVaQQ5JLTA.mp4",
+    "a": 94.0,
+    "b": 97.0,
+    "see": "방 안 펠트 발난로 상자",
+    "cx": 0.45,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L12": [
+   {
+    "src": "flVaQQ5JLTA.mp4",
+    "a": 106,
+    "b": 110,
+    "see": "소파 옆 세운 펠트 판과 손",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L13": [
+   {
+    "src": "E4GrSKTO5bk.mp4",
+    "a": 60,
+    "b": 64,
+    "see": "책상 밑 판 안에 넣은 다리",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   },
+   {
+    "src": "E4GrSKTO5bk.mp4",
+    "a": 116.0,
+    "b": 119.0,
+    "see": "판 안에 발 넣고 앉음",
+    "cx": 0.55,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L14": [
+   {
+    "src": "E4GrSKTO5bk.mp4",
+    "a": 120,
+    "b": 122.8,
+    "see": "판 안에 발 넣고 앉은 다리",
+    "cx": 0.5,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ],
+  "L15": [
+   {
+    "src": "flVaQQ5JLTA.mp4",
+    "a": 120.0,
+    "b": 124.0,
+    "see": "소파 옆 발난로와 강아지 방석",
+    "cx": 0.45,
+    "zoom": 1.0,
+    "cy": 0.5
+   }
+  ]
+ }
+}

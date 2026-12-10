@@ -1,0 +1,56 @@
+{
+ "sha256": "a4a3ebde7cf471ef9c7961d305fa6ea1175b95e028719766672857bd129cde24",
+ "q": "b9a7641cc271d2ad",
+ "model": "gemini-2.5-flash",
+ "who": "제미나이(소리·화면) — 회원 허락 2026-11-08",
+ "usage": {
+  "promptTokenCount": 8536,
+  "candidatesTokenCount": 300,
+  "totalTokenCount": 11946,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 866
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 6838
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 832
+   }
+  ],
+  "thoughtsTokenCount": 3110,
+  "serviceTier": "standard"
+ },
+ "result": {
+  "voice": {
+   "natural": "자연스럽고 명확합니다.",
+   "issues": []
+  },
+  "script_match": [
+   {
+    "t": 0.0,
+    "script": "아기 손톱 / 깎지 말고 간다고?",
+    "heard": "아기 손톱 깎지 말고 간다고? 깎지 않고 가는 손톱깎이?"
+   }
+  ],
+  "sfx": {
+   "overall": "적절한 볼륨과 타이밍으로 사용되었습니다.",
+   "issues": [
+    {
+     "t": 0.0,
+     "what": "0.00초 'opener(표지)'는 시각 효과이므로 효과음 목록에서 제외되어야 합니다."
+    }
+   ]
+  },
+  "mix": "나레이션 볼륨이 일정하고 잡음 없이 깨끗합니다.",
+  "picture": [],
+  "verdict": "고칠 곳 있음",
+  "fix_first": [
+   "대본 0.0~1.4초 구간 수정 (실제 나레이션과 일치하도록 '깎지 않고 가는 손톱깎이?' 추가)",
+   "효과음 목록에서 0.00초 'opener(표지)' 항목 제거"
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "mode": "thumb",
+ "item": "레이저 거리측정기",
+ "via": "jev",
+ "model": "jev-1.14.0",
+ "second": 16.0,
+ "description": "D 16.0초 — 대리석 위 노란 줄자 옆에 빨간 레이저 거리측정기, 화면에 숫자가 뜨고 손가락이 버튼을 누름, 측정기 전체가 크게, 박힌 글 없음",
+ "pick_p": 0.89,
+ "confidence": 0.85,
+ "probabilities": {
+  "16.0": 0.89,
+  "17.0": 0.0,
+  "22.5": 0.03,
+  "23.0": 0.08
+ },
+ "usage": {
+  "input_tokens": 828,
+  "output_tokens": 50
+ },
+ "claude": "16.0",
+ "agree": true,
+ "note": "Claude 판단과 같음 (16.0초)",
+ "at": "2026-11-26T22:28:40",
+ "channel": "클릭노트"
+}

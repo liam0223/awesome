@@ -1,0 +1,240 @@
+{
+ "slug": "click_note_ep17_babynail",
+ "brand": "클릭노트",
+ "pan": "클릭노트판",
+ "title_card": {
+  "lines": [
+   "아기 손톱",
+   "깎지 말고 간다고?"
+  ],
+  "box": "깎지 않고 가는 손톱깎이?"
+ },
+ "top_title": [
+  "깎지 않고 가는 손톱깎이?"
+ ],
+ "forbidden_words": [
+  "Momcozy",
+  "momcozy",
+  "맘코지",
+  "모멘코지",
+  "Amazon",
+  "아마존"
+ ],
+ "facts": {
+  "f1": "갈아서 다듬는 전동 네일 파일 — 쿠팡 상품명 'Baby Nail File Electric … Baby Nail Trimmer'(9756909671) · 재료 FZ 20~31 · G 14.2~18.9",
+  "f2": "헤드 7가지가 끼워짐 — FZ 리뷰 말 'comes with seven different grinding heads that just pop right into your filer'(FZ 4.6~7.1) · G 9.4~10.9",
+  "f3": "USB-C 충전 — FZ 리뷰 말 'It comes with a USB-C charging port'(FZ 8.3~10.4)",
+  "f4": "세기 네 단계 — FZ 리뷰 말 'It can file at four different levels'",
+  "f5": "LED 불빛 — FZ 리뷰 말 'The LED light is super helpful for their tiny hands' · 쿠팡 상품명 'Gentle Night Light'(FZ 15.8~19.2)",
+  "f6": "케이스 — FZ 설명란 'Comes with multiple file heads and a travel case' · G 6.4~9.3",
+  "f7": "안전·통증·효능·금액·RPM 은 말하지 않음(리뷰의 'painless'·'stop filing' 은 안전 주장이라 안 씀)"
+ },
+ "viral_tags": [
+  "바이럴",
+  "해외바이럴"
+ ],
+ "lines": [
+  {
+   "id": "T",
+   "layer": "제목",
+   "display": "아기 손톱 / 깎지 말고 간다고?",
+   "read": "아기 손톱 깎지 말고 간다고?",
+   "role": "훅"
+  },
+  {
+   "id": "L1",
+   "layer": "해설",
+   "display": "손톱은 쑥쑥 자라는데",
+   "read": "손톱은 쑥쑥 자라는데",
+   "role": "다리"
+  },
+  {
+   "id": "L2",
+   "layer": "해설",
+   "display": "손가락은 콩알만 하고",
+   "read": "손가락은 콩알만 하고",
+   "role": "다리"
+  },
+  {
+   "id": "L3",
+   "layer": "해설",
+   "display": "꼼지락대면 손이 덜덜 떨리던 거",
+   "read": "꼼지락대면 손이 덜덜 떨리던 거",
+   "role": "다리"
+  },
+  {
+   "id": "L4",
+   "layer": "해설",
+   "display": "이건 그 유명한 바로",
+   "read": "이건 그 유명한 바로",
+   "role": "공개"
+  },
+  {
+   "id": "L5",
+   "layer": "해설",
+   "display": "아기 전동 손톱정리기",
+   "read": "아기 전동 손톱정리기",
+   "role": "공개",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": "손톱정리기",
+     "why": "제품 처음 드러남"
+    }
+   ]
+  },
+  {
+   "id": "L6",
+   "layer": "해설",
+   "display": "깎는 대신 갈아서 다듬는 거",
+   "read": "깎는 대신 갈아서 다듬는 거",
+   "role": "본문"
+  },
+  {
+   "id": "L7",
+   "layer": "해설",
+   "display": "헤드를 톡 끼우고",
+   "read": "헤드를 톡 끼우고",
+   "role": "본문",
+   "sfx": [
+    {
+     "kind": "pop",
+     "at": "톡",
+     "why": "끼움"
+    }
+   ]
+  },
+  {
+   "id": "L8",
+   "layer": "해설",
+   "display": "버튼 꾹 누르면 위잉",
+   "read": "버튼 꾹 누르면 위잉",
+   "role": "본문",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": "위잉",
+     "why": "작동"
+    }
+   ]
+  },
+  {
+   "id": "L9",
+   "layer": "해설",
+   "display": "헤드가 일곱 가지나 들어 있고",
+   "read": "헤드가 일곱 가지나 들어 있고",
+   "role": "본문"
+  },
+  {
+   "id": "L10",
+   "layer": "해설",
+   "display": "세기도 네 단계로 바뀌는데",
+   "read": "세기도 네 단계로 바뀌는데",
+   "role": "본문"
+  },
+  {
+   "id": "L11",
+   "layer": "해설",
+   "display": "게다가 충전은 USB-C로",
+   "read": "게다가 충전은 유에스비 씨로",
+   "role": "본문"
+  },
+  {
+   "id": "L12",
+   "layer": "큰글",
+   "display": "진짜 미친 포인트는",
+   "read": "진짜 미친 포인트는",
+   "role": "고조"
+  },
+  {
+   "id": "L13",
+   "layer": "해설",
+   "display": "앞쪽에 불빛이 들어와서",
+   "read": "앞쪽에 불빛이 들어와서",
+   "role": "고조"
+  },
+  {
+   "id": "L14",
+   "layer": "해설",
+   "display": "작은 손톱 끝까지 환하다는 거",
+   "read": "작은 손톱 끝까지 환하다는 거",
+   "role": "고조"
+  },
+  {
+   "id": "L15",
+   "layer": "해설",
+   "display": "손가락 하나씩 쓱쓱",
+   "read": "손가락 하나씩 쓱쓱",
+   "role": "끝",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": "쓱쓱",
+     "why": "다듬기"
+    }
+   ]
+  },
+  {
+   "id": "L16",
+   "layer": "해설",
+   "display": "엄지부터 새끼손가락까지",
+   "read": "엄지부터 새끼손가락까지",
+   "role": "끝"
+  },
+  {
+   "id": "L17",
+   "layer": "해설",
+   "display": "케이스째 챙겨 다니기도 편하고",
+   "read": "케이스째 챙겨 다니기도 편하고",
+   "role": "끝"
+  },
+  {
+   "id": "L18",
+   "layer": "해설",
+   "display": "이제 손톱깎이는 서랍 속으로",
+   "read": "이제 손톱깎이는 서랍 속으로",
+   "role": "끝",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": "서랍",
+     "why": "끝 줄 마무리"
+    }
+   ]
+  }
+ ],
+ "src_note": "세로 원본 2편(같은 제품) — G(G1tXNeTmQ_E 제조사 공식, 박힌 글 없음 · 상자 상표·사람 얼굴 구간 뺌) · FZ(-FZqunJsBOk 리뷰, 위 박힌 자막을 delogo 로 지운 src/FZqunJsBOk_clean.mp4)",
+ "title_why": "회원 2026-11-14 '썸네일 문구와 제목이 간결하고 짧고 궁금하게'",
+ "vary": {
+  "seed": 1476136379,
+  "sfx_pack": "pack14",
+  "insert": "그 유명한",
+  "big_fx": "zoom_punch",
+  "big_sfx": {
+   "pack": "pack12",
+   "kind": "dung"
+  },
+  "word_fx": "glow",
+  "enter": {
+   "L1": "slam",
+   "L2": "fade",
+   "L3": "overPop",
+   "L4": "jelly",
+   "L5": "glPop",
+   "L6": "riseClip",
+   "L7": "drop",
+   "L8": "typing",
+   "L9": "overPopBig",
+   "L10": "shake",
+   "L11": "pop",
+   "L12": "glPop",
+   "L13": "popBounce",
+   "L14": "overPop",
+   "L15": "wide",
+   "L16": "slide",
+   "L17": "blurUp",
+   "L18": "grow"
+  },
+  "why": "회원지시 2026-11-08 — 편마다 랜덤"
+ }
+}

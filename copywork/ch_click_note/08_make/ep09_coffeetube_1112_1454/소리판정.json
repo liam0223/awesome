@@ -1,0 +1,54 @@
+{
+ "sha256": "c36e88262eb3268b19a5f0340fb9f15a2638f4d16baa1a7fa31698f42f44de12",
+ "q": "0441b949e0d51d07",
+ "model": "gemini-2.5-flash",
+ "who": "제미나이(소리·화면) — 회원 허락 2026-11-08",
+ "usage": {
+  "promptTokenCount": 6703,
+  "candidatesTokenCount": 280,
+  "totalTokenCount": 8645,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 803
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5260
+   },
+   {
+    "modality": "AUDIO",
+    "tokenCount": 640
+   }
+  ],
+  "thoughtsTokenCount": 1662,
+  "serviceTier": "standard"
+ },
+ "result": {
+  "voice": {
+   "natural": "전반적으로 자연스럽고 명확하게 들립니다.",
+   "issues": []
+  },
+  "script_match": [],
+  "sfx": {
+   "overall": "효과음이 적절하게 사용되었으나, 한 부분에서 나레이션을 가리는 문제가 있습니다.",
+   "issues": [
+    {
+     "t": 11.16,
+     "what": "커피를 짜는 'whoosh' 효과음이 나레이션을 살짝 가릴 정도로 너무 큽니다."
+    }
+   ]
+  },
+  "mix": "나레이션 볼륨이 일정하고 잡음 없이 깨끗하며, 끝 처리도 깔끔합니다.",
+  "picture": [
+   {
+    "t": 0.0,
+    "what": "상단에 '클릭노트'와 '[광고]' 문구가 지속적으로 노출됩니다."
+   }
+  ],
+  "verdict": "고칠 곳 있음",
+  "fix_first": [
+   "11.16초 구간의 'whoosh' 효과음 볼륨을 줄여 나레이션이 명확하게 들리도록 조정해야 합니다."
+  ]
+ }
+}
